@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Laura Jones": {
+      "orcid": "0000-0001-5755-4977"
+    },
+    "Madeleine Verriotis": {
+      "orcid": "0000-0003-3019-0370"
+    },
+    "Robert Cooper": {},
+    "Maria Pureza Laudiano-Dray": {},
+    "Mohammed Rupawala": {},
+    "Judith Meek": {},
+    "Lorenzo Fabrizi": {
+      "orcid": "0000-0002-9582-0727"
+    },
+    "Maria Fitzgerald": {
+      "orcid": "0000-0003-4188-0123"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.13252388.v3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7554/elife.71655",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000721",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000721",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA (fNIRS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "156 MB (33 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 neonates acquired at the bedside in a neonatal unit at University College London Hospitals. Recordings were made during a clinically required heel lance and during innocuous mechanical stimulation of the heel and hand, to map nociceptive responses in the neonatal somatosensory cortex. This copy is converted to BIDS-NIRS (SNIRF) from the original Homer2 .nirs files.",
+  "methods_description": "Continuous-wave fNIRS (780 and 850 nm) was recorded at the bedside during heel lance or innocuous mechanical stimulation of the limbs. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling. Stimulus onsets were taken from the Homer condition information.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "neonate"
+    },
+    {
+      "term": "nociception"
+    },
+    {
+      "term": "Somatosensory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
+    },
+    {
+      "term": "heel lance"
+    },
+    {
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+    }
+  ],
+  "source_hash": "df873d0466e44d91d52f5c7e5e2514bd09fea91faf7c5a0ae1a257796211f15c"
+}
