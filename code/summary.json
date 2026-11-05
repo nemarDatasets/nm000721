@@ -1,0 +1,12 @@
+{
+  "id": "figshare_13252388",
+  "cid": "figshare:13252388",
+  "format": "nirs",
+  "n_selected": 32,
+  "n_ok": 32,
+  "n_fail": 0,
+  "subjects": 32,
+  "hours": 12.879,
+  "rt_all": true,
+  "converter_commit": "911207ec88"
+}

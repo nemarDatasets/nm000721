@@ -1,0 +1,9 @@
+{
+  "TaskName": "HeelLance",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 42,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 1238.5,
+  "RecordingType": "continuous"
+}
