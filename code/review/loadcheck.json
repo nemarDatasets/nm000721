@@ -1,0 +1,882 @@
+{
+ "id": "figshare_13252388",
+ "n_files": 32,
+ "checked": 32,
+ "files": [
+  {
+   "file": "sub-290201/nirs/sub-290201_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 13592,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 21,
+   "annotations": 21,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24748765
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-290301/nirs/sub-290301_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 9.999999999999998,
+   "n_times": 19401,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 21,
+   "annotations": 21,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34580075
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-290401/nirs/sub-290401_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 18987,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 19,
+   "annotations": 19,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1481196
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-290501/nirs/sub-290501_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 17635,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 20,
+   "annotations": 20,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1340052
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-290601/nirs/sub-290601_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 5153,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 7,
+   "annotations": 7,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3147779
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-290701/nirs/sub-290701_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 9.999999999999998,
+   "n_times": 24611,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 24,
+   "annotations": 24,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18446535
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-290801/nirs/sub-290801_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 21610,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 17,
+   "annotations": 17,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.54157955
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-290901/nirs/sub-290901_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 17794,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 21,
+   "annotations": 21,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.006071842500000001
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-291001/nirs/sub-291001_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 9.999999999999998,
+   "n_times": 14438,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 11,
+   "annotations": 11,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23179349999999999
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-291101/nirs/sub-291101_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 9.999999999999998,
+   "n_times": 20046,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 25,
+   "annotations": 25,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.09589685
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-291201/nirs/sub-291201_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 9.999999999999998,
+   "n_times": 19876,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 24,
+   "annotations": 24,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.4818859
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-291301/nirs/sub-291301_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 9.999999999999998,
+   "n_times": 14928,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 21,
+   "annotations": 21,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25078829999999996
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-291501/nirs/sub-291501_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 21483,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 21,
+   "annotations": 21,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2949504
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-291601/nirs/sub-291601_task-HeelLance_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 8747,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 2,
+   "annotations": 2,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2227881
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-291701/nirs/sub-291701_task-HeelLance_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 14060,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 2,
+   "annotations": 2,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.37717195000000003
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-291801/nirs/sub-291801_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 9.999999999999998,
+   "n_times": 22957,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 24,
+   "annotations": 24,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.13866385
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-291901/nirs/sub-291901_task-HeelLance_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 9.999999999999998,
+   "n_times": 12492,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 2,
+   "annotations": 2,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34254535
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-292101/nirs/sub-292101_task-HeelLance_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 13565,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 2,
+   "annotations": 2,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.17008105
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-292201/nirs/sub-292201_task-HeelLance_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 16579,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 2,
+   "annotations": 2,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.03476349
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-292301/nirs/sub-292301_task-HeelLance_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 14167,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 2,
+   "annotations": 2,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.054139770000000004
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-292401/nirs/sub-292401_task-HeelLance_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 9.999999999999998,
+   "n_times": 6274,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 2,
+   "annotations": 2,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2731996
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-292501/nirs/sub-292501_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 20468,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 25,
+   "annotations": 25,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.12825229999999999
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-292601/nirs/sub-292601_task-HeelLance_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 12385,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 2,
+   "annotations": 2,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.10633275
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-292701/nirs/sub-292701_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 9.999999999999998,
+   "n_times": 15616,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 22,
+   "annotations": 22,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.41005630000000004
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-292801/nirs/sub-292801_task-HeelLance_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 7101,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 1,
+   "annotations": 1,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2310949
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-292901/nirs/sub-292901_task-HeelLance_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 9488,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 2,
+   "annotations": 2,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25606894999999996
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-293001/nirs/sub-293001_task-HeelLance_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 16700,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 3,
+   "annotations": 3,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.4319875
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-293101/nirs/sub-293101_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 9.999999999999998,
+   "n_times": 11072,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 11,
+   "annotations": 11,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25035684999999996
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-293201/nirs/sub-293201_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 6726,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 10,
+   "annotations": 10,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3110168
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-293401/nirs/sub-293401_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 8172,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 13,
+   "annotations": 13,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1151996
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-293501/nirs/sub-293501_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 8613,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0556097
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-293601/nirs/sub-293601_task-HandHeelTouch_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 42,
+   "types": {
+    "fnirs_cw_amplitude": 42
+   },
+   "n_fnirs": 42,
+   "sfreq": 10.0,
+   "n_times": 8907,
+   "sidecar_sfreq": 10.0,
+   "sfreq_match": true,
+   "events_tsv": 12,
+   "annotations": 12,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.5095958
+   },
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 1344
+ },
+ "sfreqs": [
+  9.999999999999998,
+  10.0
+ ],
+ "annotations_total": 403,
+ "verdict": "LOAD_OK",
+ "seconds": 11.2
+}

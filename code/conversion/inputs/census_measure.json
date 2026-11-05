@@ -1,0 +1,765 @@
+{
+ "cid": "figshare:13252388",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/13252388",
+ "time": "2026-11-04T13:51:28Z",
+ "recordings": [
+  {
+   "format": "nirs",
+   "n_samples": 8907,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "aec2035082cd2180",
+   "duration_s": 890.7,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Hand tap"
+   ],
+   "n_conditions": 2,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/293601.nirs",
+   "size": 2730336
+  },
+  {
+   "format": "nirs",
+   "n_samples": 5153,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "a6538f4c971a7eac",
+   "duration_s": 515.3,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot tap"
+   ],
+   "n_conditions": 2,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/29060102.nirs",
+   "size": 1591413
+  },
+  {
+   "format": "nirs",
+   "n_samples": 19876,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "17be253ed247d5f2",
+   "duration_s": 1987.6,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot tap",
+    "Hand tap"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/291201.nirs",
+   "size": 6076059
+  },
+  {
+   "format": "nirs",
+   "n_samples": 8172,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "2f322626840a099f",
+   "duration_s": 817.2,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Hand tap"
+   ],
+   "n_conditions": 2,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/293401.nirs",
+   "size": 2499985
+  },
+  {
+   "format": "nirs",
+   "n_samples": 13592,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "e8c9160e458afba8",
+   "duration_s": 1359.2,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot brush",
+    "Foot tap"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/290201.nirs",
+   "size": 4137935
+  },
+  {
+   "format": "nirs",
+   "n_samples": 14438,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "dc76ab9718e52658",
+   "duration_s": 1443.8,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot tap"
+   ],
+   "n_conditions": 2,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/291001.nirs",
+   "size": 4419260
+  },
+  {
+   "format": "nirs",
+   "n_samples": 22957,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "e50ce5d8421627a8",
+   "duration_s": 2295.7,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot tap",
+    "Hand tap"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/291801.nirs",
+   "size": 7089517
+  },
+  {
+   "format": "nirs",
+   "n_samples": 18987,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "8e5aeac7bf0a051b",
+   "duration_s": 1898.7,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot tap",
+    "Foot brush"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/290401.nirs",
+   "size": 5855584
+  },
+  {
+   "format": "nirs",
+   "n_samples": 21610,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "9708d7d5e7bdb334",
+   "duration_s": 2161.0,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot tap",
+    "Foot brush"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/290801.nirs",
+   "size": 6614008
+  },
+  {
+   "format": "nirs",
+   "n_samples": 6726,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "750cd86ed962341c",
+   "duration_s": 672.6,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Hand tap"
+   ],
+   "n_conditions": 2,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/293201.nirs",
+   "size": 2060632
+  },
+  {
+   "format": "nirs",
+   "n_samples": 14928,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "d799d42a2656fa82",
+   "duration_s": 1492.8,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot tap",
+    "Hand tap"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/291301.nirs",
+   "size": 4558380
+  },
+  {
+   "format": "nirs",
+   "n_samples": 20468,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "936de14023c2105a",
+   "duration_s": 2046.8,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Hand tap",
+    "Foot tap"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/292501.nirs",
+   "size": 6256302
+  },
+  {
+   "format": "nirs",
+   "n_samples": 19401,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "16e0da6c44ba4996",
+   "duration_s": 1940.1,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot brush",
+    "Foot tap"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/290301.nirs",
+   "size": 5884818
+  },
+  {
+   "format": "nirs",
+   "n_samples": 20046,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "a2fb1c9fd7c463bb",
+   "duration_s": 2004.6,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot tap",
+    "Foot brush"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/291101.nirs",
+   "size": 6183509
+  },
+  {
+   "format": "nirs",
+   "n_samples": 15616,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "0a84831d73c3a2c3",
+   "duration_s": 1561.6,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Hand tap",
+    "Foot tap"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/292701.nirs",
+   "size": 4746713
+  },
+  {
+   "format": "nirs",
+   "n_samples": 8613,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "4a56a3ee2e2d300f",
+   "duration_s": 861.3,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Hand tap"
+   ],
+   "n_conditions": 2,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/293501.nirs",
+   "size": 2639763
+  },
+  {
+   "format": "nirs",
+   "n_samples": 11072,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "8736a17d680bdb14",
+   "duration_s": 1107.2,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "2",
+    "Hand tap"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/293101.nirs",
+   "size": 3397196
+  },
+  {
+   "format": "nirs",
+   "n_samples": 21483,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "4964a22d49166d6e",
+   "duration_s": 2148.3,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot tap",
+    "Hand tap"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/291501.nirs",
+   "size": 6569392
+  },
+  {
+   "format": "nirs",
+   "n_samples": 24611,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "d169c96b21e7a6c9",
+   "duration_s": 2461.1,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "2",
+    "Foot brush",
+    "Foot tap"
+   ],
+   "n_conditions": 4,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/290701.nirs",
+   "size": 7542883
+  },
+  {
+   "format": "nirs",
+   "n_samples": 17635,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "f19aec421c2d66d1",
+   "duration_s": 1763.5,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot brush",
+    "Foot tap"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/290501.nirs",
+   "size": 5438754
+  },
+  {
+   "format": "nirs",
+   "n_samples": 17794,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "ca0ef0756a89183f",
+   "duration_s": 1779.4,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Foot brush",
+    "Foot tap"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Hand_Heel Touch/290901.nirs",
+   "size": 5473943
+  },
+  {
+   "format": "nirs",
+   "n_samples": 7101,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "aec7f609b280dbc3",
+   "duration_s": 710.1,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Lance"
+   ],
+   "n_conditions": 2,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Heel Lance/292801.nirs",
+   "size": 2178605
+  },
+  {
+   "format": "nirs",
+   "n_samples": 6274,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "5841003a52cf5262",
+   "duration_s": 627.4,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Control",
+    "Lance"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Heel Lance/292401.nirs",
+   "size": 1928272
+  },
+  {
+   "format": "nirs",
+   "n_samples": 12385,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "5b7ee6798f809d14",
+   "duration_s": 1238.5,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "2",
+    "Control",
+    "Lance"
+   ],
+   "n_conditions": 4,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Heel Lance/292601.nirs",
+   "size": 3838256
+  },
+  {
+   "format": "nirs",
+   "n_samples": 16700,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "195e075e52bad137",
+   "duration_s": 1670.0,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Control",
+    "Lance"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Heel Lance/293001.nirs",
+   "size": 5099594
+  },
+  {
+   "format": "nirs",
+   "n_samples": 16579,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "19325a4ef47e505d",
+   "duration_s": 1657.9,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "2",
+    "Control",
+    "Lance"
+   ],
+   "n_conditions": 4,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Heel Lance/292201.nirs",
+   "size": 5129795
+  },
+  {
+   "format": "nirs",
+   "n_samples": 8747,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "a3c2fd2e4f9c742e",
+   "duration_s": 874.7,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Control",
+    "Auditory",
+    "Lance"
+   ],
+   "n_conditions": 4,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Heel Lance/291601.nirs",
+   "size": 2681858
+  },
+  {
+   "format": "nirs",
+   "n_samples": 9488,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "af18f8627b2ba1dd",
+   "duration_s": 948.8,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "2",
+    "Control",
+    "Lance"
+   ],
+   "n_conditions": 4,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Heel Lance/292901.nirs",
+   "size": 2910470
+  },
+  {
+   "format": "nirs",
+   "n_samples": 14167,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "3f40693fe289e538",
+   "duration_s": 1416.7,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Control",
+    "Lance"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Heel Lance/292301.nirs",
+   "size": 4381302
+  },
+  {
+   "format": "nirs",
+   "n_samples": 12492,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "8ac1a12297b1b907",
+   "duration_s": 1249.2,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Control",
+    "Lance"
+   ],
+   "n_conditions": 3,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Heel Lance/291901.nirs",
+   "size": 3855690
+  },
+  {
+   "format": "nirs",
+   "n_samples": 13565,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "0f836068c0ba3dbf",
+   "duration_s": 1356.5,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "2",
+    "Control",
+    "Lance"
+   ],
+   "n_conditions": 4,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Heel Lance/292101.nirs",
+   "size": 4158663
+  },
+  {
+   "format": "nirs",
+   "n_samples": 14060,
+   "n_series": 42,
+   "fs": 10.0,
+   "fp": "acfa9cc87f6de9c3",
+   "duration_s": 1406.0,
+   "n_pairs": 21,
+   "n_sources": 8,
+   "n_detectors": 8,
+   "wavelengths": [
+    780.0,
+    850.0
+   ],
+   "conditions": [
+    "M",
+    "Control",
+    "Auditory",
+    "Lance"
+   ],
+   "n_conditions": 4,
+   "path": "Raw NIRS files.zip!Raw NIRS files/Heel Lance/291701.nirs",
+   "size": 4303238
+  }
+ ],
+ "sidecars": [],
+ "participants": [],
+ "channels_tsv": [],
+ "events_types": {},
+ "errors": [],
+ "exts": {
+  "nirs": 32,
+  "ds_store": 3,
+  "xlsx": 1
+ },
+ "n_files": 2,
+ "bytes": 141928728,
+ "n_entries": 36,
+ "bids_dirs": [],
+ "kind_counts": {
+  "nirs": 32,
+  "generic": 1
+ },
+ "state": "measured",
+ "seconds": 2.0,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

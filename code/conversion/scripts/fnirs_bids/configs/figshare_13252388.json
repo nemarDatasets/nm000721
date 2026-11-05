@@ -1,0 +1,16 @@
+{
+ "formats": [
+  "nirs"
+ ],
+ "subject_regex": "/(\\d{6})\\d*\\.nirs$",
+ "task_regex": "Raw NIRS files/([^/]+)/",
+ "subjects_expected": 32,
+ "subjects_evidence": "32 .nirs files with 32 distinct test-occasion codes, all listed in NIRS demographics.xlsx; Jones et al. 2022 (eLife) report thirty-two infants",
+ "paper_doi": "10.7554/elife.71655",
+ "participants_note": [
+  "Each subject is one infant test occasion (source file code). Per-occasion demographics (gestational and postmenstrual age, postnatal age, sex, birth weight, head measures, delivery, Apgar, ward, ventilation, stimulation site) are in the source workbook NIRS demographics.xlsx and are not carried into participants.tsv.",
+  "Paper values (Jones et al. 2022, eLife): thirty-two infants, 35-42 gestational weeks at birth, 0-7 days of age, 12 female."
+ ],
+ "events_note": "trial_type is the Homer condition name (CondNames); conditions without onsets in the files (M, 2, Auditory) do not appear. value keeps the Homer stimulus value; -1 marks stimuli disabled in Homer (excluded), following the Homer convention, not stated by the release. Durations are not stored in Homer files (n/a).",
+ "not_converted_note": "Not converted: the demographics workbook (NIRS demographics.xlsx); Homer aux channels and processed procResult in the .nirs files."
+}
