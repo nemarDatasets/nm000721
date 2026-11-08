@@ -16,7 +16,8 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.6084/m9.figshare.13252388.v3",
     "https://figshare.com/articles/dataset/Widespread_nociceptive_maps_in_the_human_neonatal_somatosensory_cortex_-_RAW_DATA/13252388",
-    "https://doi.org/10.7554/elife.71655"
+    "https://doi.org/10.7554/elife.71655",
+    "https://doi.org/10.1101/2021.07.29.454164"
   ],
   "GeneratedBy": [
     {
@@ -32,5 +33,9 @@
       "URL": "https://figshare.com/articles/dataset/Widespread_nociceptive_maps_in_the_human_neonatal_somatosensory_cortex_-_RAW_DATA/13252388"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.7554/elife.71655)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.7554/elife.71655).",
+  "EthicsApprovals": [
+    "Ethical approval for this study was given by the NHS Health Research Authority (London – Surrey Borders)",
+    "Informed written parental consent was obtained before each study (REC no: 11/LO/0350; NIHR Portfolio Study ID: 12036)."
+  ]
 }

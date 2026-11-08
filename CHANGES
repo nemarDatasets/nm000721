@@ -1,3 +1,9 @@
+1.0.2
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 3e6c2c7a2df9; MATCH.md: fact by fact, deposit value, preprint value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.1101_20210729.454164.txt (CC-BY).
+  - dataset_description.json: EthicsApprovals added (only fields that were missing); the preprint DOI appended to ReferencesAndLinks.
+  - *_nirs.json: CapManufacturer, CapManufacturersModelName, Manufacturer, ManufacturersModelName added to 32 sidecar files (descriptive fields stated by the preprint); no value from the data changed.
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (2 files, 141,928,728 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 911207ec88, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

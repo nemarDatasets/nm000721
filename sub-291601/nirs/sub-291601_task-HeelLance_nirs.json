@@ -5,5 +5,9 @@
   "NIRSSourceOptodeCount": 8,
   "NIRSDetectorOptodeCount": 8,
   "RecordingDuration": 874.7,
-  "RecordingType": "continuous"
+  "RecordingType": "continuous",
+  "Manufacturer": "Gowerlabs",
+  "ManufacturersModelName": "NTS",
+  "CapManufacturer": "EasyCap",
+  "CapManufacturersModelName": "custom"
 }
