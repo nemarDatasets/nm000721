@@ -37,5 +37,10 @@
   "EthicsApprovals": [
     "Ethical approval for this study was given by the NHS Health Research Authority (London – Surrey Borders)",
     "Informed written parental consent was obtained before each study (REC no: 11/LO/0350; NIHR Portfolio Study ID: 12036)."
+  ],
+  "Funding": [
+    "Medical Research Council, MR/M006468/1",
+    "Medical Research Council, MR/L019248/1",
+    "Medical Research Council, MR/S003207/1"
   ]
 }
