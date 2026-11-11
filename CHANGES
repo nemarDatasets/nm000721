@@ -1,3 +1,8 @@
+1.0.4
+  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+  - participants.tsv: column(s) gestational_age_weeks, postmenstrual_age_weeks, postnatal_age_days, sex, birth_weight_g, apgar_5min added from per-participant source tables; descriptions in participants.json.
+  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+
 1.0.3
   - Track 2 enrichment (Bruno 2026-11-09), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (3 entries), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.6084/m9.figshare.13252388.v3).

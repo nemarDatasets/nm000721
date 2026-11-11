@@ -1,0 +1,54 @@
+{
+ "base": "bf4bbcc7437708fd8c09257bcd49487765e3f430",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "inputs": {
+  "E": {
+   "base": "bf4bbcc74377",
+   "json_sha256": "dabb1767e3b715f474f0fdd92594629ca9b060fbacd87b8b307f83d0643e47a9",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_e_1111/participants/nm000721.tsv",
+   "ready_sha256": "d8c7da5fe987050944bf2e1702cd2a3c5defe4be7e8a2c2e3ba94443ab7d4464",
+   "tsv_sha256": "df75199d40f01a9a84265ace281e2286fd96f466b19ed2d553580b7b12bcac04"
+  }
+ },
+ "payloads_added": [
+  "E"
+ ],
+ "payloads_skipped": {
+  "D": "montage QA fail: montage QA failed this tree: written tier(s) ['T5'] in tiers_fail (entry code geomd0_v4, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )"
+ },
+ "results": {
+  "E": {
+   "cells_filled": 0,
+   "cells_in_new_columns": 192,
+   "columns_added": [
+    "gestational_age_weeks",
+    "postmenstrual_age_weeks",
+    "postnatal_age_days",
+    "sex",
+    "birth_weight_g",
+    "apgar_5min"
+   ],
+   "columns_filled": [],
+   "deposit_ids": 32,
+   "described": [
+    "apgar_5min",
+    "birth_weight_g",
+    "gestational_age_weeks",
+    "postmenstrual_age_weeks",
+    "postnatal_age_days",
+    "sex"
+   ],
+   "description_keys_dropped_not_strict_json": [],
+   "existing_column_descriptions": [],
+   "existing_differs": 0,
+   "participants_json": "descriptions added",
+   "payload_base": "bf4bbcc7437708fd8c09257bcd49487765e3f430",
+   "payload_ids": 32,
+   "status": "added",
+   "subkeys_added": [],
+   "tsv_changed": true
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
