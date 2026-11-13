@@ -2,7 +2,7 @@
 
 - Preprint: Laura Jones (first author) (2022). Widespread nociceptive maps in the human neonatal somatosensory cortex. https://doi.org/10.1101/2021.07.29.454164
 - Association: confirmed (data statement: all raw data on Figshare 10.6084/m9.figshare.13252388.v3 / deposit ReferencesAndLinks doi:10.6084/m9.figshare.13252388.v3 and doi:10.7554/elife. [...]; N: 32 newborn infants (hand touch 11, heel touch 16, 6 had both; heel lance 11) / deposit 32 sub-* folders (HandHeelTouch 21, HeelLance 11); task: clinically required heel lance or innocuous touch of heel/hand / deposit TaskName HandHeelTouch, HeelLance; device: Gowerlabs NTS, 780/850 nm, 10 Hz, 8 sources x 8 detectors, 21 channels / deposit 8 src, 8 det, 21 pairs, 780/850 nominal, 10 Hz; authors: Jones L., Verriotis M., Cooper R.J., Laudiano-Dray M.P., Rupawala M., Meek J., Fabrizi L., Fitzgerald M. / deposit same 8 authors (figshare creators)).
-- Match made by the facts lane against commit 3e6c2c7a2df9ae07b6aa5f9bdc6cdef46a2be2a7; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 3e6c2c7a2df9 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
