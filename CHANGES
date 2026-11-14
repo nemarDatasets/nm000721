@@ -1,3 +1,6 @@
+1.0.7
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.6
   - Name changed to "fNIRS somatosensory responses to heel lance and innocuous touch of the hand or heel in newborns (Jones et al. 2022)" (was "fNIRS of nociceptive responses in the neonatal somatosensory cortex (Jones et al. 2022)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
