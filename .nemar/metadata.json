@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS somatosensory responses to heel lance and innocuous touch of the hand or heel in newborns (Jones et al. 2022)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 newborn infants at University College London Hospitals, acquired during clinically required heel lance and during innocuous mechanical touch of the heel and hand. The data support mapping of nociceptive and tactile responses in the neonatal somatosensory cortex. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "Bedside fNIRS recordings used a Gowerlabs NTS system with 8 sources and 8 detectors (21 channels) at 780 and 850 nm, sampled at 10 Hz. Stimuli were a clinically required heel lance or innocuous touch of the heel or hand. Source Homer .nirs files were converted to SNIRF.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 32 newborn infants in a neonatal unit. Cortical haemodynamic responses were measured following a clinically required heel lance or innocuous mechanical touch of the heel or hand. The data were converted to BIDS-NIRS (SNIRF) from the original public figshare release and support mapping of nociceptive and tactile somatosensory responses in the neonatal brain.",
+  "methods_description": "fNIRS was recorded at the bedside using a Gowerlabs NTS system (780 and 850 nm, 10 Hz, 8 sources and 8 detectors forming 21 channels) with a custom EasyCap. Stimuli were heel lance or innocuous touch of the heel or hand. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,16 +32,21 @@
       "term": "newborn infants"
     },
     {
-      "term": "pain"
-    },
-    {
-      "term": "heel lance"
+      "term": "nociception"
     },
     {
       "term": "somatosensory cortex"
     },
     {
+      "term": "heel lance"
+    },
+    {
       "term": "touch"
+    },
+    {
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
     }
   ],
   "related_identifiers": [
@@ -106,5 +111,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "b296d72dc06bf96b9bb2acb1e5e58970950d3b945dd8d4cb9e7bafdbeeb012cc"
+  "source_hash": "6573ec296ec211b97b4799b5f3d095cde8cf091981f2957ba4a75f997d66726f"
 }
