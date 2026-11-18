@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS somatosensory responses to heel lance and innocuous touch of the hand or heel in newborns (Jones et al. 2022)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 32 newborn infants in a neonatal unit. Recordings were made during a clinically required heel lance or during innocuous mechanical touch of the heel or hand. It supports investigation of the spatial organisation of nociceptive and tactile responses in the neonatal somatosensory cortex. Data were converted from Homer .nirs files to BIDS-NIRS (SNIRF).",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Gowerlabs NTS system at 780 and 850 nm and 10 Hz. The montage had 8 sources and 8 detectors forming 21 channels, mounted in an EasyCap custom cap. Recordings were made at the bedside in the neonatal unit during heel lance or innocuous touch of the heel or hand. Source Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 32 newborn infants in a neonatal unit. Cortical haemodynamic responses were measured during clinically required heel lance and during innocuous mechanical stimulation (touch) of the heel or hand. The data were used to map widespread nociceptive and tactile responses in the neonatal somatosensory cortex, and are provided in BIDS-NIRS (SNIRF) format converted from the original Homer .nirs release.",
+  "methods_description": "fNIRS was recorded at the bedside with a Gowerlabs NTS system (780 and 850 nm, 10 Hz, 8 sources and 8 detectors forming 21 channels) using a custom EasyCap layout. Stimuli were a clinically required heel lance or innocuous touch of the hand or heel. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,9 +32,6 @@
       "term": "newborn infants"
     },
     {
-      "term": "pain"
-    },
-    {
       "term": "nociception"
     },
     {
@@ -45,6 +42,11 @@
     },
     {
       "term": "touch"
+    },
+    {
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
     }
   ],
   "related_identifiers": [
@@ -109,5 +111,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "8953d518ec34aa01950d502cb3678d30527b4d7b5fc92317a08370ca40ac4731"
+  "source_hash": "d7ec83fed97768f6d31306fc37da779869a851ab3657846d5ebb8f02564ef25c"
 }
