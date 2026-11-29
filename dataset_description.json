@@ -1,5 +1,5 @@
 {
-  "Name": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA (fNIRS)",
+  "Name": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -43,5 +43,5 @@
     "Medical Research Council, MR/L019248/1",
     "Medical Research Council, MR/S003207/1"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
