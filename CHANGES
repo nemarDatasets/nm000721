@@ -1,3 +1,7 @@
+1.0.16 2026-11-29
+  - README title set to the dataset Name "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA" (it was "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA (fNIRS)").
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-11-29
   - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: sourcedata/figshare_13252388/NIRS demographics.xlsx (3 sheets).
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
