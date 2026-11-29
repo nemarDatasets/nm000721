@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 32 newborn infants in the neonatal unit at University College London Hospitals. Recordings were made during a clinically required heel lance or during innocuous mechanical touch of the heel and hand. It supports mapping of nociceptive and tactile responses in the neonatal somatosensory cortex. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "fNIRS was recorded at the bedside with a Gowerlabs NTS system (780 and 850 nm, 10 Hz, 8 sources and 8 detectors forming 21 channels) using a custom EasyCap. Tasks were heel lance and innocuous touch of the heel or hand. Original Homer .nirs files were converted to SNIRF without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 newborn infants in the neonatal unit at University College London Hospitals. Recordings were made during a clinically required heel lance or during innocuous mechanical stimulation of the heel and hand. The aim was to map nociceptive-evoked activity across the neonatal somatosensory cortex. This copy is converted to BIDS-NIRS (SNIRF) from the original figshare release.",
+  "methods_description": "Gowerlabs NTS CW fNIRS recorded at 10 Hz at 780 and 850 nm, using 8 sources and 8 detectors. Recordings were made at the bedside during heel lance or innocuous touch of the heel and hand. Original Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,13 +29,14 @@
       "term": "fNIRS"
     },
     {
-      "term": "neonate"
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
     },
     {
-      "term": "pain"
-    },
-    {
-      "term": "nociception"
+      "term": "Infant, Newborn",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007231"
     },
     {
       "term": "Somatosensory Cortex",
@@ -43,7 +44,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
     },
     {
-      "term": "touch"
+      "term": "nociception"
     },
     {
       "term": "heel lance"
@@ -112,5 +113,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "bf64e2f6b56472c16850642fb921b2b1568617812073d360746c5068466c3cf2"
+  "source_hash": "900e9c5fe773a0bec1e25f760b488dc74920d23d13005a44c25cc712a8ee08a0"
 }
