@@ -1,4 +1,4 @@
-# fNIRS somatosensory responses to heel lance and innocuous touch of the hand or heel in newborns (Jones et al. 2022)
+# Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA (fNIRS)
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1101%2F2021.07.29.454164-blue)](https://doi.org/10.1101/2021.07.29.454164)
 
@@ -23,23 +23,31 @@ Brain activity (fNIRS) was recorded following a clinically-required heel lance p
 - Recordings converted: 32 of 32 selected (nirs files in the release); subjects: 32; total duration: 12.879 h.
 - fNIRS recording files found by the census, by format: {'nirs': 32}. Only the nirs files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'ds_store': 3, 'xlsx': 1}. They stay available from the source repository.
-- Not converted: the demographics workbook (NIRS demographics.xlsx); Homer aux channels and processed procResult in the .nirs files.
+- Not converted to BIDS files: the demographics workbook (NIRS demographics.xlsx; six of its columns are copied into participants.tsv); Homer aux channels and processed procResult in the .nirs files.
 - Tasks (BIDS task labels): HandHeelTouch, HeelLance.
 - Wavelengths (census, nm): 780; 850.
 - Signal type (census): Hb concentration (Homer procResult/dc); raw CW intensity (Homer .nirs d).
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1344}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
+## Files in this dataset (counted from the files)
+
+- 32 subjects, no sessions, one recording each: 21 of task HandHeelTouch and 11 of task HeelLance, 32 SNIRF files (nirs/*_nirs.snirf) converted from the release's Homer .nirs files, each with _nirs.json, _channels.tsv, _events.tsv, _optodes.tsv and _coordsystem.json.
+- Every recording has 42 channels (NIRSCWAMPLITUDE), 8 sources and 8 detectors, and is sampled at 10 Hz; recordings last 8.6 to 41.0 minutes, 12.879 h in total.
+- 403 events over the 32 events.tsv files.
+- participants.tsv: participant_id and six demographic columns (see Participants).
+- sourcedata/: the release files as downloaded (figshare_13252388/), the paper (paper/), sourcedata/README, the source licence and the subject map; code/: conversion code and checks.
+
 ## Participants
 
-- participants.tsv lists the 32 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- Each subject is one infant test occasion (source file code). Per-occasion demographics (gestational and postmenstrual age, postnatal age, sex, birth weight, head measures, delivery, Apgar, ward, ventilation, stimulation site) are in the source workbook NIRS demographics.xlsx and are not carried into participants.tsv.
+- participants.tsv lists the 32 converted subjects with six columns besides participant_id, copied per test occasion from the release workbook NIRS demographics.xlsx (see participants.json): gestational_age_weeks, postmenstrual_age_weeks, postnatal_age_days, sex (20 M, 12 F), birth_weight_g and apgar_5min.
+- Each subject is one infant test occasion (source file code). The other per-occasion columns of the workbook (head measures, delivery, ward, ventilation, stimulation site) are not carried into participants.tsv.
 - Paper values (Jones et al. 2022, eLife): thirty-two infants, 35-42 gestational weeks at birth, 0-7 days of age, 12 female.
 - Census value, population: clinical: neonatal (source: metadata text).
 
 ## Conversion
 
 - Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. sourcedata/subject_map.tsv gives the source code of each BIDS label.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 32 of 32 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
