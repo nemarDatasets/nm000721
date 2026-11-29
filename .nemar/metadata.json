@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 newborn infants at University College London Hospitals, acquired during clinically required heel lance or innocuous mechanical stimulation of the heel and hand. The dataset supports investigation of nociceptive and tactile responses across the neonatal somatosensory cortex. It is a BIDS-NIRS (SNIRF) conversion of the original figshare release of Homer2 .nirs files.",
-  "methods_description": "fNIRS was recorded at the bedside in the neonatal unit with a Gowerlabs NTS system (780 and 850 nm, 10 Hz, 8 sources and 8 detectors) during heel lance or innocuous touch of the heel and hand. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 newborn infants in the neonatal unit at University College London Hospitals, acquired during a clinically required heel lance or innocuous mechanical touch of the heel and hand. The dataset supports investigation of nociceptive and tactile representations in the neonatal somatosensory cortex. This copy is a BIDS-NIRS (SNIRF) conversion of the original Homer .nirs files released on figshare.",
+  "methods_description": "fNIRS was recorded at the bedside with a Gowerlabs NTS system (780 and 850 nm, 10 Hz, 8 sources and 8 detectors) during heel lance or innocuous touch of the heel and hand. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,10 +35,9 @@
       "term": "nociception"
     },
     {
-      "term": "somatosensory cortex"
-    },
-    {
-      "term": "heel lance"
+      "term": "Somatosensory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
     },
     {
       "term": "Pain",
@@ -46,9 +45,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "heel lance"
     }
   ],
   "related_identifiers": [
@@ -108,9 +105,8 @@
     ".snirf",
     ".tsv",
     ".txt",
-    ".xlsx",
     ".yml",
     ".zip"
   ],
-  "source_hash": "3c729e20486db10b0e281c12d99e912a11fce88d83a6b38716f6df7a56fe5de1"
+  "source_hash": "943168f81c98b66020f7ac975f97193de7fca0e14c49b56c51ce2d09369ef2e0"
 }
