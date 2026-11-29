@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 newborn infants in the neonatal unit at University College London Hospitals. Recordings were made during a clinically required heel lance or innocuous mechanical touch of the heel and hand. The data map nociceptive-evoked cortical activity in the neonatal somatosensory cortex. This copy is converted to BIDS-NIRS (SNIRF) from the original figshare release of Homer .nirs files.",
-  "methods_description": "fNIRS was recorded at the bedside with a Gowerlabs NTS system (780 and 850 nm, 10 Hz, 8 sources and 8 detectors). Stimuli were heel lance or innocuous touch of the heel and hand. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 newborn infants at University College London Hospitals, acquired during clinically required heel lance or innocuous mechanical stimulation of the heel and hand. The dataset supports investigation of nociceptive and tactile responses across the neonatal somatosensory cortex. It is a BIDS-NIRS (SNIRF) conversion of the original figshare release of Homer2 .nirs files.",
+  "methods_description": "fNIRS was recorded at the bedside in the neonatal unit with a Gowerlabs NTS system (780 and 850 nm, 10 Hz, 8 sources and 8 detectors) during heel lance or innocuous touch of the heel and hand. Homer .nirs files were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,9 +46,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
     },
     {
-      "term": "Infant, Newborn",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007231"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
