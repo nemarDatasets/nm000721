@@ -29,7 +29,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.13252388.v3",
+      "DOI": "10.6084/m9.figshare.13252388.v3",
       "URL": "https://figshare.com/articles/dataset/Widespread_nociceptive_maps_in_the_human_neonatal_somatosensory_cortex_-_RAW_DATA/13252388"
     }
   ],
@@ -43,5 +43,5 @@
     "Medical Research Council, MR/L019248/1",
     "Medical Research Council, MR/S003207/1"
   ],
-  "Version": "1.0.17"
+  "Version": "1.0.18"
 }
