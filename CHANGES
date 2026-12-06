@@ -1,3 +1,6 @@
+1.0.19 2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+
 1.0.18 2026-12-05
   - removed 2 redundant original source file(s) (1 x .tsv, 1 x .zip) from the release tree.
   - removed 3 redundant original source file(s) (3 x .tsv) from the release tree.
