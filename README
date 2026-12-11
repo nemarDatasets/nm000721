@@ -11,13 +11,13 @@ Brain activity (fNIRS) was recorded following a clinically-required heel lance p
 
 ## Citation and contact
 
-Laura Jones, Madeleine Verriotis, Robert Cooper, Maria Pureza Laudiano-Dray, Mohammed Rupawala, Judith Meek, Lorenzo Fabrizi, Maria Fitzgerald. "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA". https://figshare.com/articles/dataset/Widespread_nociceptive_maps_in_the_human_neonatal_somatosensory_cortex_-_RAW_DATA/13252388. This deposit is a signal-identical BIDS conversion of that release.
+Laura Jones, Madeleine Verriotis, Robert Cooper, Maria Pureza Laudiano-Dray, Mohammed Rupawala, Judith Meek, Lorenzo Fabrizi, Maria Fitzgerald. "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA". https://doi.org/10.6084/m9.figshare.13252388.v3. This deposit is a BIDS-NIRS (SNIRF 1.1) conversion of the raw continuous-wave fNIRS recordings from that release, preserving the original sample values, sampling rates, channel lists, and event markers.
 
 ## Source
 
 - Repository: figshare (figshare:13252388)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.13252388.v3
-- URL: https://figshare.com/articles/dataset/Widespread_nociceptive_maps_in_the_human_neonatal_somatosensory_cortex_-_RAW_DATA/13252388
+- Dataset DOI: https://doi.org/10.6084/m9.figshare.13252388.v3 (Version 3) (Version 3)
+- URL: https://doi.org/10.6084/m9.figshare.13252388.v3
 - Creators (repository metadata): Laura Jones; Madeleine Verriotis; Robert Cooper; Maria Pureza Laudiano-Dray; Mohammed Rupawala; Judith Meek; Lorenzo Fabrizi; Maria Fitzgerald
 - Publication year: 2022
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
@@ -27,12 +27,12 @@ Laura Jones, Madeleine Verriotis, Robert Cooper, Maria Pureza Laudiano-Dray, Moh
 ## Licence and ethics status (2026-12-05)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethical approval for this study was given by the NHS Health Research Authority (London – Surrey Borders); Informed written parental consent was obtained before each study (REC no: 11/LO/0350; NIHR Portfolio Study ID: 12036).
+- Ethics approvals recorded in dataset_description.json: Ethical approval for this study was given by the NHS Health Research Authority (London - Surrey Borders) and the study conformed to the standards set by the Declaration of Helsinki. Informed written parental consent was obtained before each study (REC no: 11/LO/0350; NIHR Portfolio Study ID: 12036).
 
 
 ## At a glance
 
-- 32 participant(s); 32 SNIRF recording(s); task(s): HandHeelTouch, HeelLance; device (sidecar): Gowerlabs NTS; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 32 participant(s); 32 SNIRF recording(s); task(s): HandHeelTouch, HeelLance; device (sidecar): Gowerlabs NTS; sampling 10.0 Hz (raw continuous-wave intensity preserved in SNIRF 1.1; details in Conversion below).
 
 ## Contents of this copy
 
@@ -51,7 +51,7 @@ Laura Jones, Madeleine Verriotis, Robert Cooper, Maria Pureza Laudiano-Dray, Moh
 - Every recording has 42 channels (NIRSCWAMPLITUDE), 8 sources and 8 detectors, and is sampled at 10 Hz; recordings last 8.6 to 41.0 minutes, 12.879 h in total.
 - 403 events over the 32 events.tsv files.
 - participants.tsv: participant_id and six demographic columns (see Participants).
-- sourcedata/: the release files as downloaded, with the edits listed in CHANGES (figshare_13252388/), the plain text of the preprint (paper/), sourcedata/README, the source licence and the subject map; code/: conversion code and checks.
+- sourcedata/: upstream release manifest and exclusion log (`figshare_13252388/MANIFEST.tsv`, `EXCLUDED.tsv`), plain text of the preprint (`paper/`), `sourcedata/README`, and `LICENCE-source.txt` (`Raw NIRS files.zip`, `NIRS demographics.xlsx`, and `subject_map.tsv` are omitted); `derivatives/neuralreport/`: 4-file NeuralReport QC report; `code/`: conversion code and checks.
 
 ## Participants
 
@@ -63,7 +63,7 @@ Laura Jones, Madeleine Verriotis, Robert Cooper, Maria Pureza Laudiano-Dray, Moh
 ## Conversion
 
 - Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. sourcedata/subject_map.tsv gives the source code of each BIDS label.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. `subject_map.tsv` is omitted from this public neonatal BIDS release; `sub-*` labels use only the non-identifying numeric infant test-occasion codes from the upstream release.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 32 of 32 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
@@ -81,7 +81,8 @@ Laura Jones, Madeleine Verriotis, Robert Cooper, Maria Pureza Laudiano-Dray, Moh
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_13252388/: the original release files as downloaded, except for the de-identification edits listed in CHANGES (images, documents and editor debris removed; spreadsheets converted to .tsv text) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_13252388/: upstream release manifest (`MANIFEST.tsv`) and screening log (`EXCLUDED.tsv`); `Raw NIRS files.zip`, `NIRS demographics.xlsx` (and intermediate `.tsv` sheet exports), and `subject_map.tsv` are omitted (available at https://doi.org/10.6084/m9.figshare.13252388.v3; see `sourcedata/README`).
+- derivatives/neuralreport/: 4-file NeuralReport quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
@@ -101,4 +102,4 @@ Laura Jones, Madeleine Verriotis, Robert Cooper, Maria Pureza Laudiano-Dray, Moh
 
 ## Source files not included in this release
 
-The original upstream files that the BIDS conversion was made from (3 x .tsv) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+The original upstream archive (`Raw NIRS files.zip`), the demographics workbook (`NIRS demographics.xlsx` and its intermediate `.tsv` sheet exports), and `sourcedata/subject_map.tsv` are omitted from this BIDS repository; only the 32 converted BIDS-NIRS SNIRF recordings (with `MeasurementDate="unknown"` and non-identifying numeric participant codes), metadata sidecars, conversion scripts, and `derivatives/neuralreport/` QC summary are included. The pinned upstream release is cited in `SourceDatasets` (https://doi.org/10.6084/m9.figshare.13252388.v3, Version 3).

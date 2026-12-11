@@ -1,3 +1,9 @@
+1.0.20 2026-12-11
+  - Pinned SourceDatasets Version "3" and URL https://doi.org/10.6084/m9.figshare.13252388.v3 and recorded the complete verbatim EthicsApprovals statement from Jones et al. (2022, doi:10.7554/elife.71655).
+  - Added .gitattributes keeping text/HTML/JSON/TSV/Markdown metadata in regular Git and added 4-file derivatives/neuralreport/ quality-control report.
+  - Reconciled README and sourcedata/README with the tracked BIDS tree (confirming Raw NIRS files.zip, NIRS demographics.xlsx, and subject_map.tsv are omitted and participant IDs use non-identifying neonatal test-occasion codes).
+  - Version in dataset_description.json set to 1.0.20 (was 1.0.19).
+
 1.0.19 2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
 

@@ -101,6 +101,7 @@
     "427 MB (37 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
