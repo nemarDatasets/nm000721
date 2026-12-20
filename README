@@ -2,104 +2,45 @@
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1101%2F2021.07.29.454164-blue)](https://doi.org/10.1101/2021.07.29.454164)
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
-
-## Original description (repository metadata, shortened)
-
-Brain activity (fNIRS) was recorded following a clinically-required heel lance procedure or innocuous mechanical stimulation of the limbs (heel and hand) at the bedside in the neonatal unit at University College London Hospitals. Files are in .nirs format for use with Homer2 open access software. [...]
-
-
-## Citation and contact
-
-Laura Jones, Madeleine Verriotis, Robert Cooper, Maria Pureza Laudiano-Dray, Mohammed Rupawala, Judith Meek, Lorenzo Fabrizi, Maria Fitzgerald. "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA". https://doi.org/10.6084/m9.figshare.13252388.v3. This deposit is a BIDS-NIRS (SNIRF 1.1) conversion of the raw continuous-wave fNIRS recordings from that release, preserving the original sample values, sampling rates, channel lists, and event markers.
+This repository contains a BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the public Figshare release. Please cite the original release and associated paper.
 
 ## Source
 
-- Repository: figshare (figshare:13252388)
-- Dataset DOI: https://doi.org/10.6084/m9.figshare.13252388.v3 (Version 3) (Version 3)
-- URL: https://doi.org/10.6084/m9.figshare.13252388.v3
-- Creators (repository metadata): Laura Jones; Madeleine Verriotis; Robert Cooper; Maria Pureza Laudiano-Dray; Mohammed Rupawala; Judith Meek; Lorenzo Fabrizi; Maria Fitzgerald
-- Publication year: 2022
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.7554/elife.71655 (Widespread nociceptive maps in the human neonatal somatosensory cortex) [dataset config (reviewed)]
-
-
-## Licence and ethics status (2026-12-05)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethical approval for this study was given by the NHS Health Research Authority (London - Surrey Borders) and the study conformed to the standards set by the Declaration of Helsinki. Informed written parental consent was obtained before each study (REC no: 11/LO/0350; NIHR Portfolio Study ID: 12036).
-
+- Figshare DOI: https://doi.org/10.6084/m9.figshare.13252388.v3 (Version 3)
+- Associated paper: https://doi.org/10.7554/elife.71655
+- Source licence: CC-BY-4.0; the repository licence is recorded in `LICENSE`.
 
 ## At a glance
 
-- 32 participant(s); 32 SNIRF recording(s); task(s): HandHeelTouch, HeelLance; device (sidecar): Gowerlabs NTS; sampling 10.0 Hz (raw continuous-wave intensity preserved in SNIRF 1.1; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 32 of 32 selected (nirs files in the release); subjects: 32; total duration: 12.879 h.
-- fNIRS recording files found by the census, by format: {'nirs': 32}. Only the nirs files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'ds_store': 3, 'xlsx': 1}. They stay available from the source repository.
-- Not converted to BIDS files: the demographics workbook (NIRS demographics.xlsx; six of its columns are copied into participants.tsv); Homer aux channels and processed procResult in the .nirs files.
-- Tasks (BIDS task labels): HandHeelTouch, HeelLance.
-- Wavelengths (census, nm): 780; 850.
-- Signal type (census): Hb concentration (Homer procResult/dc); raw CW intensity (Homer .nirs d).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1344}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Files in this dataset (counted from the files)
-
-- 32 subjects, no sessions, one recording each: 21 of task HandHeelTouch and 11 of task HeelLance, 32 SNIRF files (nirs/*_nirs.snirf) converted from the release's Homer .nirs files, each with _nirs.json, _channels.tsv, _events.tsv, _optodes.tsv and _coordsystem.json.
-- Every recording has 42 channels (NIRSCWAMPLITUDE), 8 sources and 8 detectors, and is sampled at 10 Hz; recordings last 8.6 to 41.0 minutes, 12.879 h in total.
-- 403 events over the 32 events.tsv files.
-- participants.tsv: participant_id and six demographic columns (see Participants).
-- sourcedata/: upstream release manifest and exclusion log (`figshare_13252388/MANIFEST.tsv`, `EXCLUDED.tsv`), plain text of the preprint (`paper/`), `sourcedata/README`, and `LICENCE-source.txt` (`Raw NIRS files.zip`, `NIRS demographics.xlsx`, and `subject_map.tsv` are omitted); `derivatives/neuralreport/`: 4-file NeuralReport QC report; `code/`: conversion code and checks.
-
-## Participants
-
-- participants.tsv lists the 32 converted subjects with six columns besides participant_id, copied per test occasion from the release workbook NIRS demographics.xlsx (see participants.json): gestational_age_weeks, postmenstrual_age_weeks, postnatal_age_days, sex (20 M, 12 F), birth_weight_g and apgar_5min.
-- Each subject is one infant test occasion (source file code). The other per-occasion columns of the workbook (head measures, delivery, ward, ventilation, stimulation site) are not carried into participants.tsv.
-- Paper values (Jones et al. 2022, eLife): thirty-two infants, 35-42 gestational weeks at birth, 0-7 days of age, 12 female.
-- Census value, population: clinical: neonatal (source: metadata text).
+- 32 subjects, 0 sessions, and 32 SNIRF recordings.
+- Tasks: `HandHeelTouch` and `HeelLance`.
+- Every recording has 42 channels (`channel_counts=[42]`) and is sampled at 10 Hz (`sampling_rates_hz=[10]`).
+- The recordings contain raw continuous-wave fNIRS intensity, with 8 sources, 8 detectors, and 780/850 nm wavelengths.
+- There are 403 events across the 32 recordings.
 
 ## Conversion
 
-- Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. `subject_map.tsv` is omitted from this public neonatal BIDS release; `sub-*` labels use only the non-identifying numeric infant test-occasion codes from the upstream release.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 32 of 32 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
+The source Homer `.nirs` recordings were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling. The conversion preserved samples, time vectors, channel lists, and event markers. Conversion code, inputs, checks, review reports, and processing configuration are under `code/`.
 
-## Optode positions
+The upstream archive and demographics workbook are not included in this repository. The retained source inventory and screening log are under `sourcedata/figshare_13252388/`; the preprint text and its licence are under `sourcedata/paper/`.
 
-- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
-- Census position class: (c) 2D layout only.
+## Participants and ethics
 
-## Events
+`participants.tsv` contains the 32 converted subjects and six demographic columns described by `participants.json`. Each subject is one infant test occasion. The study ethics and consent statement is recorded in `dataset_description.json`.
 
-- 403 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- trial_type is the Homer condition name (CondNames); conditions without onsets in the files (M, 2, Auditory) do not appear. value keeps the Homer stimulus value; -1 marks stimuli disabled in Homer (excluded), following the Homer convention, not stated by the release. Durations are not stored in Homer files (n/a).
-- Condition labels found by the census: M; Foot tap; Hand tap; Lance; Control; Foot brush; 2; Auditory.
+## Quality checks
 
-## Source data, code and quality checks (version 1.0.1)
+The tracked QC summaries report 32 of 32 recordings read successfully, 42 channels per recording, 10 Hz sampling, and 403 events. The NeuralReport summary is under `derivatives/neuralreport/`.
 
-- sourcedata/figshare_13252388/: upstream release manifest (`MANIFEST.tsv`) and screening log (`EXCLUDED.tsv`); `Raw NIRS files.zip`, `NIRS demographics.xlsx` (and intermediate `.tsv` sheet exports), and `subject_map.tsv` are omitted (available at https://doi.org/10.6084/m9.figshare.13252388.v3; see `sourcedata/README`).
-- derivatives/neuralreport/: 4-file NeuralReport quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-- The paper PDF is not included in this copy; the paper is cited by DOI.
+## Directory layout
 
-## Paper and verification
-
-- Preprint: Laura Jones (first author) (2022). Widespread nociceptive maps in the human neonatal somatosensory cortex. https://doi.org/10.1101/2021.07.29.454164
-- Association with this dataset: confirmed (data statement: all raw data on Figshare 10.6084/m9.figshare.13252388.v3 / deposit ReferencesAndLinks doi:10.6084/m9.figshare.13252388.v3 and doi:10.7554/elife. [...]; N: 32 newborn infants (hand touch 11, heel touch 16, 6 had both; heel lance 11) / deposit 32 sub-* folders (HandHeelTouch 21, HeelLance 11); task: clinically required heel lance or innocuous touch of heel/hand / deposit TaskName HandHeelTouch, HeelLance; device: Gowerlabs NTS, 780/850 nm, 10 Hz, 8 sources x 8 detectors, 21 channels / deposit 8 src, 8 det, 21 pairs, 780/850 nominal, 10 Hz; authors: Jones L., Verriotis M., Cooper R.J., Laudiano-Dray M.P., Rupawala M., Meek J., Fabrizi L., Fitzgerald M. / deposit same 8 authors (figshare creators)).
-- Checked against this deposit at commit 3e6c2c7a2df9 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.1101_20210729.454164.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDFs are not included; the papers are cited by DOI.
-- Agrees (6): device.wavelengths_nm (780, 850); device.sampling_rate_hz (10); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (21 source-detector channels, stored as 42 BIDS channels = 21 x 2 wavelengths); participants.n (32).
-- Filled in from the preprint (6): CapManufacturer = EasyCap in *_nirs.json (32 files) (doi:10.1101/2021.07.29.454164, Materials and methods > fNIRS recording, paragraph 36); CapManufacturersModelName = custom in *_nirs.json (32 files) (doi:10.1101/2021.07.29.454164, Materials and methods > fNIRS recording, paragraph 36); Manufacturer = Gowerlabs in *_nirs.json (32 files) (doi:10.1101/2021.07.29.454164, Materials and methods > fNIRS recording, paragraph 36); ManufacturersModelName = NTS in *_nirs.json (32 files) (doi:10.1101/2021.07.29.454164, Materials and methods > fNIRS recording, paragraph 36); EthicsApprovals = Ethical approval for this study was given by the NHS Health Research Authority (London – Surrey Borders), Informed writt [...] in dataset_description.json (doi:10.1101/2021.07.29.454164, Materials and methods > Participants, paragraph 25); ReferencesAndLinks = https://doi.org/10.1101/2021.07.29.454164 in dataset_description.json (the preprint).
-- Stated by the preprint, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.sd_distance_mm (25-40); placement.system (10-5); placement.anchors_10_20 (Cz, T7); placement.regions (somatomotor cortex (contralateral to stimulation), medial somatomotor cortex (ip [...]); participants.age_range (0, 7); participants.age_unit (days); participants.population (infants (newborn)).
-- Disagrees (0): nothing.
-- Ethics (preprint): "Ethical approval for this study was given by the NHS Health Research Authority (London – Surrey Borders)" "Informed written parental consent was obtained before each study (REC no: 11/LO/0350; NIHR Portfolio Study ID: 12036)." (doi:10.1101/2021.07.29.454164, Materials and methods > Participants, paragraph 25); consent: "Informed written parental consent was obtained before each study.".
-
-## Source files not included in this release
-
-The original upstream archive (`Raw NIRS files.zip`), the demographics workbook (`NIRS demographics.xlsx` and its intermediate `.tsv` sheet exports), and `sourcedata/subject_map.tsv` are omitted from this BIDS repository; only the 32 converted BIDS-NIRS SNIRF recordings (with `MeasurementDate="unknown"` and non-identifying numeric participant codes), metadata sidecars, conversion scripts, and `derivatives/neuralreport/` QC summary are included. The pinned upstream release is cited in `SourceDatasets` (https://doi.org/10.6084/m9.figshare.13252388.v3, Version 3).
+- `LICENSE`
+- `README`
+- `CHANGES`
+- `dataset_description.json`
+- `participants.tsv`
+- `participants.json`
+- `code/`
+- `derivatives/neuralreport/`
+- `sourcedata/`
+- `sub-*/nirs/`

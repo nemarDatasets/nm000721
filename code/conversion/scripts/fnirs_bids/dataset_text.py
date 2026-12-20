@@ -12,7 +12,7 @@ import re
 
 from . import bids_writer as bw
 
-CONVERTER_URL = 'https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids'
+CONVERTER_URL = 'code/conversion/scripts/fnirs_bids'
 SPDX_OK = re.compile(r'^(CC0-1\.0|CC-BY(-NC)?(-SA|-ND)?-\d\.\d|MIT|GPL-\d\.\d(-only|-or-later)?|Apache-2\.0|ODbL-1\.0|'
                      r'etalab-2\.0|BSD-[23]-Clause|PDDL-1\.0|ODC-By-1\.0)$')
 SPDX_FIX = {'GPL-3.0': 'GPL-3.0-only', 'GPL-2.0': 'GPL-2.0-only'}
@@ -64,7 +64,7 @@ TOOL_DOIS = {'10.21105/joss.01896', '10.1038/sdata.2016.44', '10.1038/s41597-019
 def paper_doi(row, cfg=None):
     cfg = cfg or {}
     if cfg.get('paper_doi'):
-        return cfg['paper_doi'], 'dataset config (reviewed)'
+        return cfg['paper_doi'], 'dataset configuration'
     if row.get('paper_link_confidence') == 'confirmed' and known(row.get('paper_link_doi')) \
             and row['paper_link_doi'].lower() not in TOOL_DOIS:
         return row['paper_link_doi'], f"paper link (confirmed, {row.get('paper_link_route') or 'search'})"
@@ -121,9 +121,9 @@ def description(row, plan, commit, cfg, src_dd=None):
         'License': cfg.get('license') or licence(row),
         'Authors': authors or ['n/a'],
         'ReferencesAndLinks': refs,
-        'GeneratedBy': [{'Name': 'fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)',
+        'GeneratedBy': [{'Name': 'fnirs_bids converter (conversion-code, scripts/fnirs_bids)',
                          'Version': commit, 'CodeURL': CONVERTER_URL,
-                         'Description': 'Conversion of the public release to BIDS-NIRS for a private NEMAR copy'}],
+                         'Description': 'Conversion of the public release to BIDS-NIRS for a NEMAR dataset copy'}],
         'SourceDatasets': [{k: v for k, v in (('DOI', (doi_url(row.get('doi')) or '').replace('https://doi.org/', 'doi:') or None),
                                               ('URL', row.get('url') if known(row.get('url')) else None)) if v}],
     }
@@ -245,7 +245,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
     L = []
     t = dataset_name(row, cfg, src_dd)
     L.append(f'# {t}\n')
-    L.append('Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). '
+    L.append('NEMAR dataset copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). '
              'It is not for publication by this deposit; please obtain and cite the original release.\n')
     if _v(row, 'description_short'):
         L.append('## Original description (repository metadata, shortened)\n')
@@ -266,7 +266,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
         L.append(f"- Publication year: {row['publication_year']}")
     lic = cfg.get('license') or row.get('licence') or 'unknown'
     L.append(f"- Licence stated by the source: {lic}" + (f" ({row['licence_url']})" if _v(row, 'licence_url') else '')
-             + ('' if known(lic) else ' (no licence stated; private copy, not for redistribution)'))
+             + ('' if known(lic) else ' (no licence stated; dataset copy, not for redistribution)'))
     if not cfg.get('license') and (lic == 'custom' or (known(lic) and licence(row) == 'LicenseRef-source-terms')):
         L.append('- The source uses its own terms (not an SPDX licence); dataset_description.json therefore says '
                  'LicenseRef-source-terms. Read the terms at the source before any reuse.')

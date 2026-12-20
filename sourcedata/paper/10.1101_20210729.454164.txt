@@ -1,7 +1,7 @@
 # Plain text of the preprint: Laura Jones (first author) (2022). Widespread nociceptive maps in the human neonatal somatosensory cortex. https://doi.org/10.1101/2021.07.29.454164
 # Source of this copy: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9090328 (version n/a), retrieved n/a; source sha256 5f8aac45cee0c5193ef2d39433bc186b491215017122fbe82ac5183ba0eba215.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (jats). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the source-text extraction (jats). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 # nm000721 paper 1
 # doi: 10.1101/2021.07.29.454164

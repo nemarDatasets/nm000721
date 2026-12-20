@@ -1,9 +1,9 @@
 # Review packet: figshare_13252388
 
 - cid: figshare:13252388 | family: homer_nirs | census format: nirs | device: unknown | licence: CC-BY-4.0 | census hours 12.88 | census participants unknown
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_13252388/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids (commit 911207ec88)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids/configs/figshare_13252388.json
+- BIDS tree: <PATH_TO_DATA>/fnirs-bids-20261104<WORK_DIR>/figshare_13252388/bids
+- converter snapshot: <PATH_TO_DATA>/fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids (commit 911207ec88)
+- dataset config: <PATH_TO_DATA>/fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids/configs/figshare_13252388.json
 
 ## Gate report
 ```json
@@ -113,9 +113,9 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (conversion-code, scripts/fnirs_bids)",
       "Version": "911207ec88",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/public-converter/conversion-code/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
@@ -193,7 +193,7 @@ Brain activity (fNIRS) was recorded following a clinically-required heel lance p
 - Creators (repository metadata): Laura Jones; Madeleine Verriotis; Robert Cooper; Maria Pureza Laudiano-Dray; Mohammed Rupawala; Judith Meek; Lorenzo Fabrizi; Maria Fitzgerald
 - Publication year: 2022
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.7554/elife.71655 (Widespread nociceptive maps in the human neonatal somatosensory cortex) [dataset config (reviewed)]
+- Associated paper: doi:10.7554/elife.71655 (Widespread nociceptive maps in the human neonatal somatosensory cortex) [dataset configuration]
 
 ## Contents of this copy
 

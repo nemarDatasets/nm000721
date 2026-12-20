@@ -16,7 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from papers_lib import P, clean_doi, extract_ids, jl, read_rows  # noqa: E402
 
-EXA = os.path.expanduser('~/.agents/skills/literature-search-exa')
+EXA = os.path.expanduser('<PATH_TO_DATA>')
 OUT = os.path.join(P, 'r4_exa.jsonl')
 RAW = os.path.join(P, 'exa_raw')
 os.makedirs(RAW, exist_ok=True)

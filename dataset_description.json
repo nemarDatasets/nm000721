@@ -20,9 +20,9 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fNIRS BIDS converter (code/conversion/scripts/fnirs_bids)",
       "Version": "911207ec88",
-      "CodeURL": "https://github.com/nemarDatasets/nm000721/tree/main/code",
+      "CodeURL": "code/conversion/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
@@ -42,5 +42,5 @@
     "Medical Research Council, MR/L019248/1",
     "Medical Research Council, MR/S003207/1"
   ],
-  "Version": "1.0.20"
+  "Version": "1.0.21"
 }

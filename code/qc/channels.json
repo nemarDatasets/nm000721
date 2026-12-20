@@ -68,9 +68,5 @@
  },
  "layout_flags": [],
  "layout_verdict": "CONSISTENT",
- "plots": [
-  "channels_distribution.png",
-  "channels_quality.png",
-  "channels_sd_heatmap.png"
- ]
+ "plots": []
 }

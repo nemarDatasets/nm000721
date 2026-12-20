@@ -1,8 +1,8 @@
 Paper: Widespread nociceptive maps in the human neonatal somatosensory cortex
 DOI: https://doi.org/10.7554/elife.71655
 Journal / year: eLife 2022
-File: 10.7554_elife.71655.pdf (sha256 c6bbc783c4066118c2f9c38d8f95696681c59ead89856dfa93d77cb2b456833a, 574372 bytes)
-Downloaded from: https://www.biorxiv.org/content/biorxiv/early/2021/07/30/2021.07.29.454164.full.pdf (final URL https://www.biorxiv.org/content/biorxiv/early/2021/07/30/2021.07.29.454164.full.pdf)
+File: 10.1101_20210729.454164.txt (plain-text preprint extract)
+Source: https://doi.org/10.1101/2021.07.29.454164
 Version: acceptedVersion
 Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
 Source of the licence statement: OpenAlex work https://openalex.org/W4225553626 location https://doi.org/10.1101/2021.07.29.454164 field "license" = 'cc-by'; retrieved 2026-11-05T11:15:11Z.
