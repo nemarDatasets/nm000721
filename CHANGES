@@ -1,9 +1,13 @@
+1.0.22	2026-12-20
+  - Reconciled README Directory layout with every tracked file on disk, including code/, sourcedata/, NeuralReport, and all 32 subject NIRS directories.
+  - Updated dataset_description.json Version to 1.0.22 and retained the verified 32-subject, 0-session, 32-recording dataset facts.
+
 1.0.21	2026-12-20
   - Replaced the root publication licence with the official byte-exact NEMAR CC-BY-4.0 LICENSE.
   - Scrubbed code/ and sourcedata/ of workstation, cluster, scratch, login, worker, and private-copy identifiers; neutralized generated provenance and kept converter references within code/.
   - Updated dataset_description.json Version to 1.0.21 and removed internal tags from GeneratedBy.
   - Rewrote README to match the dataset Name and tracked layout, documenting 32 subjects, 0 sessions, 32 SNIRF recordings, 42 channels per recording, and 10 Hz sampling.
-  - No recordings or files under code/ or sourcedata/ were deleted.
+  - All recordings and files under code/ and sourcedata/ remain retained.
 
 1.0.20	2026-12-11
   - Pinned the source release as Figshare Version 3 and recorded the complete ethics statement.
@@ -62,7 +66,7 @@
   - Added source-record funding information.
 
 1.0.2	2026-11-08
-  - Added paper matching, preprint text, missing BIDS metadata, and manufacturer fields.
+  - Added paper matching, preprint text, BIDS metadata, and manufacturer fields.
 
 1.0.1	2026-11-05
   - Added conversion review, QC summaries, sourcedata documentation, and the initial BIDS-NIRS enrichment.

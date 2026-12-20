@@ -22,7 +22,7 @@ This repository contains a BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the pu
 
 The source Homer `.nirs` recordings were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling. The conversion preserved samples, time vectors, channel lists, and event markers. Conversion code, inputs, checks, review reports, and processing configuration are under `code/`.
 
-The upstream archive and demographics workbook are not included in this repository. The retained source inventory and screening log are under `sourcedata/figshare_13252388/`; the preprint text and its licence are under `sourcedata/paper/`.
+The retained source inventory and screening log are under `sourcedata/figshare_13252388/`; the preprint text and its licence are under `sourcedata/paper/`.
 
 ## Participants and ethics
 
@@ -40,7 +40,143 @@ The tracked QC summaries report 32 of 32 recordings read successfully, 42 channe
 - `dataset_description.json`
 - `participants.tsv`
 - `participants.json`
-- `code/`
-- `derivatives/neuralreport/`
-- `sourcedata/`
-- `sub-*/nirs/`
+- `task-HandHeelTouch_events.json`
+- `task-HeelLance_events.json`
+- `.bidsignore`
+- `.nemar/metadata.json`
+
+### `derivatives/neuralreport/`
+
+- `derivatives/neuralreport/README.md`
+- `derivatives/neuralreport/dataset_description.json`
+- `derivatives/neuralreport/report.html`
+- `derivatives/neuralreport/summary.json`
+
+### `code/`
+
+- `code/README`
+- `code/conversion/inputs/census_measure.json`
+- `code/conversion/inputs/census_row.json`
+- `code/conversion/inputs/plan_row.json`
+- `code/conversion/reproduce.py`
+- `code/conversion/requirements.txt`
+- `code/conversion/run.sh`
+- `code/conversion/scripts/fnirs500/census.py`
+- `code/conversion/scripts/fnirs500/census_build.py`
+- `code/conversion/scripts/fnirs500/census_curation.py`
+- `code/conversion/scripts/fnirs500/census_fields.py`
+- `code/conversion/scripts/fnirs500/census_meta.py`
+- `code/conversion/scripts/fnirs500/census_positions.py`
+- `code/conversion/scripts/fnirs500/classify.py`
+- `code/conversion/scripts/fnirs500/common.py`
+- `code/conversion/scripts/fnirs500/containers_report.py`
+- `code/conversion/scripts/fnirs500/download.py`
+- `code/conversion/scripts/fnirs500/figshare_details.py`
+- `code/conversion/scripts/fnirs500/harvest_sources.py`
+- `code/conversion/scripts/fnirs500/literature500.py`
+- `code/conversion/scripts/fnirs500/manifest.py`
+- `code/conversion/scripts/fnirs500/merge_extra.py`
+- `code/conversion/scripts/fnirs500/next_wave.py`
+- `code/conversion/scripts/fnirs500/open_containers.py`
+- `code/conversion/scripts/fnirs500/osf_children.py`
+- `code/conversion/scripts/fnirs500/papers_collect.py`
+- `code/conversion/scripts/fnirs500/papers_exa.py`
+- `code/conversion/scripts/fnirs500/papers_extract.py`
+- `code/conversion/scripts/fnirs500/papers_lib.py`
+- `code/conversion/scripts/fnirs500/papers_link.py`
+- `code/conversion/scripts/fnirs500/report.py`
+- `code/conversion/scripts/fnirs500/resolve_urls.py`
+- `code/conversion/scripts/fnirs500/verify.py`
+- `code/conversion/scripts/fnirs500/zenodo_harvest.py`
+- `code/conversion/scripts/fnirs500/zenodo_probe.py`
+- `code/conversion/scripts/fnirs500/zenodo_report.py`
+- `code/conversion/scripts/fnirs_bids/__init__.py`
+- `code/conversion/scripts/fnirs_bids/bids_writer.py`
+- `code/conversion/scripts/fnirs_bids/configs/figshare_13252388.json`
+- `code/conversion/scripts/fnirs_bids/convert.py`
+- `code/conversion/scripts/fnirs_bids/dataset_text.py`
+- `code/conversion/scripts/fnirs_bids/gate.py`
+- `code/conversion/scripts/fnirs_bids/model.py`
+- `code/conversion/scripts/fnirs_bids/packet.py`
+- `code/conversion/scripts/fnirs_bids/privacy.py`
+- `code/conversion/scripts/fnirs_bids/readers.py`
+- `code/conversion/scripts/fnirs_bids/readers_table.py`
+- `code/conversion/scripts/fnirs_bids/readers_vendor.py`
+- `code/conversion/scripts/fnirs_bids/snirf_io.py`
+- `code/conversion/scripts/fnirs_bids/stage.py`
+- `code/paper_match/MATCH.md`
+- `code/paper_match/match.json`
+- `code/pipeline/convert_gate.sh`
+- `code/pipeline/enrich.py`
+- `code/pipeline/enrich_paper.py`
+- `code/pipeline/fnirs_datescan.py`
+- `code/pipeline/fnirs_deposit.sh`
+- `code/pipeline/loadcheck.py`
+- `code/pipeline/qc.py`
+- `code/pipeline/runner.sh`
+- `code/processing/README`
+- `code/processing/config.py`
+- `code/processing/fnirs_pipeline.py`
+- `code/qc/README`
+- `code/qc/channels.json`
+- `code/qc/recordings.tsv`
+- `code/qc/units.json`
+- `code/review/GATE.txt`
+- `code/review/REVIEW_PASS.txt`
+- `code/review/VERIFY_OK.txt`
+- `code/review/conv_conversion_report.json`
+- `code/review/conv_gate_report.json`
+- `code/review/conv_validator.json`
+- `code/review/figshare_13252388.md`
+- `code/review/loadcheck.json`
+- `code/review/packets__figshare_13252388.md`
+- `code/review/verify__figshare_13252388.md`
+- `code/summary.json`
+- `code/track2/wave_ab.json`
+- `code/track2/wave_dce.json`
+
+### `sourcedata/`
+
+- `sourcedata/LICENCE-source.txt`
+- `sourcedata/README`
+- `sourcedata/figshare_13252388/EXCLUDED.tsv`
+- `sourcedata/figshare_13252388/MANIFEST.tsv`
+- `sourcedata/paper/10.1101_20210729.454164.txt`
+- `sourcedata/paper/LICENSE.txt`
+
+### Subject NIRS files
+
+Each of the 32 subject directories contains exactly these six files:
+
+- `sub-290201/nirs/sub-290201_coordsystem.json`, `sub-290201/nirs/sub-290201_optodes.tsv`, `sub-290201/nirs/sub-290201_task-HandHeelTouch_channels.tsv`, `sub-290201/nirs/sub-290201_task-HandHeelTouch_events.tsv`, `sub-290201/nirs/sub-290201_task-HandHeelTouch_nirs.json`, `sub-290201/nirs/sub-290201_task-HandHeelTouch_nirs.snirf`
+- `sub-290301/nirs/sub-290301_coordsystem.json`, `sub-290301/nirs/sub-290301_optodes.tsv`, `sub-290301/nirs/sub-290301_task-HandHeelTouch_channels.tsv`, `sub-290301/nirs/sub-290301_task-HandHeelTouch_events.tsv`, `sub-290301/nirs/sub-290301_task-HandHeelTouch_nirs.json`, `sub-290301/nirs/sub-290301_task-HandHeelTouch_nirs.snirf`
+- `sub-290401/nirs/sub-290401_coordsystem.json`, `sub-290401/nirs/sub-290401_optodes.tsv`, `sub-290401/nirs/sub-290401_task-HandHeelTouch_channels.tsv`, `sub-290401/nirs/sub-290401_task-HandHeelTouch_events.tsv`, `sub-290401/nirs/sub-290401_task-HandHeelTouch_nirs.json`, `sub-290401/nirs/sub-290401_task-HandHeelTouch_nirs.snirf`
+- `sub-290501/nirs/sub-290501_coordsystem.json`, `sub-290501/nirs/sub-290501_optodes.tsv`, `sub-290501/nirs/sub-290501_task-HandHeelTouch_channels.tsv`, `sub-290501/nirs/sub-290501_task-HandHeelTouch_events.tsv`, `sub-290501/nirs/sub-290501_task-HandHeelTouch_nirs.json`, `sub-290501/nirs/sub-290501_task-HandHeelTouch_nirs.snirf`
+- `sub-290601/nirs/sub-290601_coordsystem.json`, `sub-290601/nirs/sub-290601_optodes.tsv`, `sub-290601/nirs/sub-290601_task-HandHeelTouch_channels.tsv`, `sub-290601/nirs/sub-290601_task-HandHeelTouch_events.tsv`, `sub-290601/nirs/sub-290601_task-HandHeelTouch_nirs.json`, `sub-290601/nirs/sub-290601_task-HandHeelTouch_nirs.snirf`
+- `sub-290701/nirs/sub-290701_coordsystem.json`, `sub-290701/nirs/sub-290701_optodes.tsv`, `sub-290701/nirs/sub-290701_task-HandHeelTouch_channels.tsv`, `sub-290701/nirs/sub-290701_task-HandHeelTouch_events.tsv`, `sub-290701/nirs/sub-290701_task-HandHeelTouch_nirs.json`, `sub-290701/nirs/sub-290701_task-HandHeelTouch_nirs.snirf`
+- `sub-290801/nirs/sub-290801_coordsystem.json`, `sub-290801/nirs/sub-290801_optodes.tsv`, `sub-290801/nirs/sub-290801_task-HandHeelTouch_channels.tsv`, `sub-290801/nirs/sub-290801_task-HandHeelTouch_events.tsv`, `sub-290801/nirs/sub-290801_task-HandHeelTouch_nirs.json`, `sub-290801/nirs/sub-290801_task-HandHeelTouch_nirs.snirf`
+- `sub-290901/nirs/sub-290901_coordsystem.json`, `sub-290901/nirs/sub-290901_optodes.tsv`, `sub-290901/nirs/sub-290901_task-HandHeelTouch_channels.tsv`, `sub-290901/nirs/sub-290901_task-HandHeelTouch_events.tsv`, `sub-290901/nirs/sub-290901_task-HandHeelTouch_nirs.json`, `sub-290901/nirs/sub-290901_task-HandHeelTouch_nirs.snirf`
+- `sub-291001/nirs/sub-291001_coordsystem.json`, `sub-291001/nirs/sub-291001_optodes.tsv`, `sub-291001/nirs/sub-291001_task-HandHeelTouch_channels.tsv`, `sub-291001/nirs/sub-291001_task-HandHeelTouch_events.tsv`, `sub-291001/nirs/sub-291001_task-HandHeelTouch_nirs.json`, `sub-291001/nirs/sub-291001_task-HandHeelTouch_nirs.snirf`
+- `sub-291101/nirs/sub-291101_coordsystem.json`, `sub-291101/nirs/sub-291101_optodes.tsv`, `sub-291101/nirs/sub-291101_task-HandHeelTouch_channels.tsv`, `sub-291101/nirs/sub-291101_task-HandHeelTouch_events.tsv`, `sub-291101/nirs/sub-291101_task-HandHeelTouch_nirs.json`, `sub-291101/nirs/sub-291101_task-HandHeelTouch_nirs.snirf`
+- `sub-291201/nirs/sub-291201_coordsystem.json`, `sub-291201/nirs/sub-291201_optodes.tsv`, `sub-291201/nirs/sub-291201_task-HandHeelTouch_channels.tsv`, `sub-291201/nirs/sub-291201_task-HandHeelTouch_events.tsv`, `sub-291201/nirs/sub-291201_task-HandHeelTouch_nirs.json`, `sub-291201/nirs/sub-291201_task-HandHeelTouch_nirs.snirf`
+- `sub-291301/nirs/sub-291301_coordsystem.json`, `sub-291301/nirs/sub-291301_optodes.tsv`, `sub-291301/nirs/sub-291301_task-HandHeelTouch_channels.tsv`, `sub-291301/nirs/sub-291301_task-HandHeelTouch_events.tsv`, `sub-291301/nirs/sub-291301_task-HandHeelTouch_nirs.json`, `sub-291301/nirs/sub-291301_task-HandHeelTouch_nirs.snirf`
+- `sub-291501/nirs/sub-291501_coordsystem.json`, `sub-291501/nirs/sub-291501_optodes.tsv`, `sub-291501/nirs/sub-291501_task-HandHeelTouch_channels.tsv`, `sub-291501/nirs/sub-291501_task-HandHeelTouch_events.tsv`, `sub-291501/nirs/sub-291501_task-HandHeelTouch_nirs.json`, `sub-291501/nirs/sub-291501_task-HandHeelTouch_nirs.snirf`
+- `sub-291601/nirs/sub-291601_coordsystem.json`, `sub-291601/nirs/sub-291601_optodes.tsv`, `sub-291601/nirs/sub-291601_task-HeelLance_channels.tsv`, `sub-291601/nirs/sub-291601_task-HeelLance_events.tsv`, `sub-291601/nirs/sub-291601_task-HeelLance_nirs.json`, `sub-291601/nirs/sub-291601_task-HeelLance_nirs.snirf`
+- `sub-291701/nirs/sub-291701_coordsystem.json`, `sub-291701/nirs/sub-291701_optodes.tsv`, `sub-291701/nirs/sub-291701_task-HeelLance_channels.tsv`, `sub-291701/nirs/sub-291701_task-HeelLance_events.tsv`, `sub-291701/nirs/sub-291701_task-HeelLance_nirs.json`, `sub-291701/nirs/sub-291701_task-HeelLance_nirs.snirf`
+- `sub-291801/nirs/sub-291801_coordsystem.json`, `sub-291801/nirs/sub-291801_optodes.tsv`, `sub-291801/nirs/sub-291801_task-HandHeelTouch_channels.tsv`, `sub-291801/nirs/sub-291801_task-HandHeelTouch_events.tsv`, `sub-291801/nirs/sub-291801_task-HandHeelTouch_nirs.json`, `sub-291801/nirs/sub-291801_task-HandHeelTouch_nirs.snirf`
+- `sub-291901/nirs/sub-291901_coordsystem.json`, `sub-291901/nirs/sub-291901_optodes.tsv`, `sub-291901/nirs/sub-291901_task-HeelLance_channels.tsv`, `sub-291901/nirs/sub-291901_task-HeelLance_events.tsv`, `sub-291901/nirs/sub-291901_task-HeelLance_nirs.json`, `sub-291901/nirs/sub-291901_task-HeelLance_nirs.snirf`
+- `sub-292101/nirs/sub-292101_coordsystem.json`, `sub-292101/nirs/sub-292101_optodes.tsv`, `sub-292101/nirs/sub-292101_task-HeelLance_channels.tsv`, `sub-292101/nirs/sub-292101_task-HeelLance_events.tsv`, `sub-292101/nirs/sub-292101_task-HeelLance_nirs.json`, `sub-292101/nirs/sub-292101_task-HeelLance_nirs.snirf`
+- `sub-292201/nirs/sub-292201_coordsystem.json`, `sub-292201/nirs/sub-292201_optodes.tsv`, `sub-292201/nirs/sub-292201_task-HeelLance_channels.tsv`, `sub-292201/nirs/sub-292201_task-HeelLance_events.tsv`, `sub-292201/nirs/sub-292201_task-HeelLance_nirs.json`, `sub-292201/nirs/sub-292201_task-HeelLance_nirs.snirf`
+- `sub-292301/nirs/sub-292301_coordsystem.json`, `sub-292301/nirs/sub-292301_optodes.tsv`, `sub-292301/nirs/sub-292301_task-HeelLance_channels.tsv`, `sub-292301/nirs/sub-292301_task-HeelLance_events.tsv`, `sub-292301/nirs/sub-292301_task-HeelLance_nirs.json`, `sub-292301/nirs/sub-292301_task-HeelLance_nirs.snirf`
+- `sub-292401/nirs/sub-292401_coordsystem.json`, `sub-292401/nirs/sub-292401_optodes.tsv`, `sub-292401/nirs/sub-292401_task-HeelLance_channels.tsv`, `sub-292401/nirs/sub-292401_task-HeelLance_events.tsv`, `sub-292401/nirs/sub-292401_task-HeelLance_nirs.json`, `sub-292401/nirs/sub-292401_task-HeelLance_nirs.snirf`
+- `sub-292501/nirs/sub-292501_coordsystem.json`, `sub-292501/nirs/sub-292501_optodes.tsv`, `sub-292501/nirs/sub-292501_task-HandHeelTouch_channels.tsv`, `sub-292501/nirs/sub-292501_task-HandHeelTouch_events.tsv`, `sub-292501/nirs/sub-292501_task-HandHeelTouch_nirs.json`, `sub-292501/nirs/sub-292501_task-HandHeelTouch_nirs.snirf`
+- `sub-292601/nirs/sub-292601_coordsystem.json`, `sub-292601/nirs/sub-292601_optodes.tsv`, `sub-292601/nirs/sub-292601_task-HeelLance_channels.tsv`, `sub-292601/nirs/sub-292601_task-HeelLance_events.tsv`, `sub-292601/nirs/sub-292601_task-HeelLance_nirs.json`, `sub-292601/nirs/sub-292601_task-HeelLance_nirs.snirf`
+- `sub-292701/nirs/sub-292701_coordsystem.json`, `sub-292701/nirs/sub-292701_optodes.tsv`, `sub-292701/nirs/sub-292701_task-HandHeelTouch_channels.tsv`, `sub-292701/nirs/sub-292701_task-HandHeelTouch_events.tsv`, `sub-292701/nirs/sub-292701_task-HandHeelTouch_nirs.json`, `sub-292701/nirs/sub-292701_task-HandHeelTouch_nirs.snirf`
+- `sub-292801/nirs/sub-292801_coordsystem.json`, `sub-292801/nirs/sub-292801_optodes.tsv`, `sub-292801/nirs/sub-292801_task-HeelLance_channels.tsv`, `sub-292801/nirs/sub-292801_task-HeelLance_events.tsv`, `sub-292801/nirs/sub-292801_task-HeelLance_nirs.json`, `sub-292801/nirs/sub-292801_task-HeelLance_nirs.snirf`
+- `sub-292901/nirs/sub-292901_coordsystem.json`, `sub-292901/nirs/sub-292901_optodes.tsv`, `sub-292901/nirs/sub-292901_task-HeelLance_channels.tsv`, `sub-292901/nirs/sub-292901_task-HeelLance_events.tsv`, `sub-292901/nirs/sub-292901_task-HeelLance_nirs.json`, `sub-292901/nirs/sub-292901_task-HeelLance_nirs.snirf`
+- `sub-293001/nirs/sub-293001_coordsystem.json`, `sub-293001/nirs/sub-293001_optodes.tsv`, `sub-293001/nirs/sub-293001_task-HeelLance_channels.tsv`, `sub-293001/nirs/sub-293001_task-HeelLance_events.tsv`, `sub-293001/nirs/sub-293001_task-HeelLance_nirs.json`, `sub-293001/nirs/sub-293001_task-HeelLance_nirs.snirf`
+- `sub-293101/nirs/sub-293101_coordsystem.json`, `sub-293101/nirs/sub-293101_optodes.tsv`, `sub-293101/nirs/sub-293101_task-HandHeelTouch_channels.tsv`, `sub-293101/nirs/sub-293101_task-HandHeelTouch_events.tsv`, `sub-293101/nirs/sub-293101_task-HandHeelTouch_nirs.json`, `sub-293101/nirs/sub-293101_task-HandHeelTouch_nirs.snirf`
+- `sub-293201/nirs/sub-293201_coordsystem.json`, `sub-293201/nirs/sub-293201_optodes.tsv`, `sub-293201/nirs/sub-293201_task-HandHeelTouch_channels.tsv`, `sub-293201/nirs/sub-293201_task-HandHeelTouch_events.tsv`, `sub-293201/nirs/sub-293201_task-HandHeelTouch_nirs.json`, `sub-293201/nirs/sub-293201_task-HandHeelTouch_nirs.snirf`
+- `sub-293401/nirs/sub-293401_coordsystem.json`, `sub-293401/nirs/sub-293401_optodes.tsv`, `sub-293401/nirs/sub-293401_task-HandHeelTouch_channels.tsv`, `sub-293401/nirs/sub-293401_task-HandHeelTouch_events.tsv`, `sub-293401/nirs/sub-293401_task-HandHeelTouch_nirs.json`, `sub-293401/nirs/sub-293401_task-HandHeelTouch_nirs.snirf`
+- `sub-293501/nirs/sub-293501_coordsystem.json`, `sub-293501/nirs/sub-293501_optodes.tsv`, `sub-293501/nirs/sub-293501_task-HandHeelTouch_channels.tsv`, `sub-293501/nirs/sub-293501_task-HandHeelTouch_events.tsv`, `sub-293501/nirs/sub-293501_task-HandHeelTouch_nirs.json`, `sub-293501/nirs/sub-293501_task-HandHeelTouch_nirs.snirf`
+- `sub-293601/nirs/sub-293601_coordsystem.json`, `sub-293601/nirs/sub-293601_optodes.tsv`, `sub-293601/nirs/sub-293601_task-HandHeelTouch_channels.tsv`, `sub-293601/nirs/sub-293601_task-HandHeelTouch_events.tsv`, `sub-293601/nirs/sub-293601_task-HandHeelTouch_nirs.json`, `sub-293601/nirs/sub-293601_task-HandHeelTouch_nirs.snirf`
