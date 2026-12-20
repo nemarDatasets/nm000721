@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 32 neonates at University College London Hospitals, acquired at the bedside during a clinically required heel lance or during innocuous mechanical stimulation of the heel and hand. The dataset is a BIDS-NIRS (SNIRF) conversion of the raw continuous-wave recordings, with 42 channels at 780 and 850 nm sampled at 10 Hz. It supports investigation of nociceptive responses in the neonatal somatosensory cortex.",
-  "methods_description": "Continuous-wave fNIRS (Gowerlabs NTS; 8 sources, 8 detectors, 42 channels, 780 and 850 nm, 10 Hz) was recorded at the bedside in the neonatal unit during heel lance or innocuous touch of the heel and hand. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, or rescaling.",
+  "description": "This dataset provides raw continuous-wave fNIRS recordings from 32 human infants, acquired to map nociceptive and tactile responses in the neonatal somatosensory cortex. Recordings were made during HandHeelTouch and HeelLance tasks with 8 sources and 8 detectors (780/850 nm, 42 channels, 10 Hz). It is a BIDS-NIRS (SNIRF 1.1) conversion of the public Figshare release, with event markers and participant demographics.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with 8 sources, 8 detectors and 780/850 nm wavelengths (42 channels per recording) during touch and heel lance tasks in infants. Source Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, cropping or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,18 +35,28 @@
       "term": "nociception"
     },
     {
-      "term": "somatosensory cortex"
-    },
-    {
-      "term": "pain"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "heel lance"
     },
     {
-      "term": "Infant, Newborn",
+      "term": "tactile"
+    },
+    {
+      "term": "Somatosensory Cortex",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007231"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
+    },
+    {
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+    },
+    {
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
     }
   ],
   "related_identifiers": [
@@ -109,5 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5ea106bc5bc261074899ff118f9edeb2b5e2f219075ae7127106cd63804ad777"
+  "source_hash": "79aea6430c6e137010c8728d4b8a0835d5875368f21818ed244f9a1a66286d7e"
 }
