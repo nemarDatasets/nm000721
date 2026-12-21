@@ -1,3 +1,6 @@
+1.0.24	2026-12-21
+  - Remove compiled __pycache__ bytecode files from code/.
+
 1.0.23	2026-12-21
   - Scrubbed internal workflow identifiers from code and NeuralReport artifacts, clarified the fNIRS channel type, and retained the complete tracked directory layout.
 
