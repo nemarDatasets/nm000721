@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 32 human infants, collected to map nociceptive and tactile responses in the neonatal somatosensory cortex. Infants underwent HandHeelTouch and HeelLance tasks while hemodynamic activity was recorded with 8 sources and 8 detectors (42 channels, 780/850 nm, 10 Hz). The data are converted to SNIRF 1.1 from the public Figshare release without filtering, resampling, or rescaling.",
-  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 10 Hz with 42 channels (8 sources, 8 detectors, 780 and 850 nm wavelengths) during touch and heel lance tasks in infants. Source Homer .nirs files were converted to SNIRF 1.1 and organized in BIDS-NIRS, preserving samples, time vectors, channel lists, and event markers.",
+  "description": "This dataset provides raw continuous-wave fNIRS recordings from 32 human neonates, collected to map cortical responses to nociceptive and tactile stimulation in the somatosensory cortex. Infants underwent hand and heel touch and heel lance procedures, with 42-channel recordings at 10 Hz (780/850 nm). It is a BIDS-NIRS (SNIRF 1.1) conversion of the public Figshare release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 8 sources and 8 detectors (42 channels, 780/850 nm, 10 Hz) in infants during the HandHeelTouch and HeelLance tasks. Source Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling, preserving samples, time vectors, channels, and event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,22 +29,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "pain"
+      "term": "neonate"
     },
     {
       "term": "nociception"
     },
     {
-      "term": "neonate"
+      "term": "somatosensory cortex"
     },
     {
-      "term": "somatosensory cortex"
+      "term": "pain"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -101,11 +98,12 @@
     ".json",
     ".md",
     ".py",
+    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "58243b79d2593743e9642dde59cf885e3bf82cd6c5a863bd172d6d129724f3c5"
+  "source_hash": "b546d11cc0bb4adb2eafb650dc0cd574d8c3f991f5db7292354e77a6a9c916d3"
 }
