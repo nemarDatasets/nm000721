@@ -1,4 +1,4 @@
-"""Part D: download manifest of VERIFIED_TS open datasets (no GATED, no DUPLICATE), sizes and lanes.
+"""Part D: download manifest of VERIFIED_TS open datasets (no GATED, no DUPLICATE), sizes and processing workers.
 
     python3 manifest.py VERIFY_DIR OUT_DIR [--class CONTAINER_TO_PEEK] [--lane-prefix c-] [--verified-tsv PATH] [--lane-by-source]
 

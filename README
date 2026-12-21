@@ -30,7 +30,7 @@ The retained source inventory and screening log are under `sourcedata/figshare_1
 
 ## Quality checks
 
-The tracked QC summaries report 32 of 32 recordings read successfully, 42 channels per recording, 10 Hz sampling, and 403 events. The NeuralReport summary is under `derivatives/neuralreport/`.
+The tracked QC summaries report 32 of 32 recordings read successfully, 42 `NIRSCWAMPLITUDE` channels per `.snirf` recording, 10.0 Hz sampling, and 403 events. The NeuralReport summary is under `derivatives/neuralreport/`.
 
 ## Directory layout
 

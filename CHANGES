@@ -1,3 +1,6 @@
+1.0.23	2026-12-21
+  - Scrubbed internal workflow identifiers from code and NeuralReport artifacts, clarified the fNIRS channel type, and retained the complete tracked directory layout.
+
 1.0.22	2026-12-20
   - Reconciled README Directory layout with every tracked file on disk, including code/, sourcedata/, NeuralReport, and all 32 subject NIRS directories.
   - Updated dataset_description.json Version to 1.0.22 and retained the verified 32-subject, 0-session, 32-recording dataset facts.

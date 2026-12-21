@@ -73,7 +73,7 @@ if dec:
         P(f'| {cb} | ' + ' | '.join(str(cnt.get(k, 0)) for k, _ in dc.most_common()) + ' |')
     P('')
 # downloads by the containers lane
-tot_b, n_ok, n_bad, lanes = 0, 0, 0, collections.Counter()
+tot_b, n_ok, n_bad, workers = 0, 0, 0, collections.Counter()
 for f in glob.glob(os.path.join(R5, 'download', 'ledger', '*.claim')):
     try:
         cl = json.load(open(f))
@@ -81,7 +81,7 @@ for f in glob.glob(os.path.join(R5, 'download', 'ledger', '*.claim')):
         continue
     if not str(cl.get('lane', '')).startswith(('c-', 'r-')):
         continue
-    lanes[cl['lane'][:2]] += 1
+    workers[cl['lane'][:2]] += 1
     try:
         rr = json.load(open(f[:-6] + '.result.json'))
         tot_b += rr.get('bytes') or 0
@@ -90,7 +90,7 @@ for f in glob.glob(os.path.join(R5, 'download', 'ledger', '*.claim')):
     except Exception:  # noqa: BLE001
         pass
 P('## Downloads by this lane\n')
-P(f'Datasets claimed {sum(lanes.values())} (containers {lanes.get("c-", 0)}, recheck {lanes.get("r-", 0)}); complete {n_ok}, '
+P(f'Datasets claimed {sum(workers.values())} (containers {workers.get("c-", 0)}, recheck {workers.get("r-", 0)}); complete {n_ok}, '
   f'incomplete {n_bad}; {tot_b / 1e12:.3f} TB on disk.\n')
 P('## New VERIFIED_TS (largest participant counts first)\n')
 P('| cid | participants | licence | size GB | title | evidence |\n|---|---|---|---|---|---|')

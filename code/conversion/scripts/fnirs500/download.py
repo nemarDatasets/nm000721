@@ -6,9 +6,9 @@ MANIFEST rows: {cid, source, target_dir, total_bytes, files: [{name, url, size, 
 `lane` == LANE, smallest datasets first (largest last). Per file: stream to <path>.part (Range-resume when the server
 supports it), hash while streaming (md5/sha256 from the repository; size-only when none is published), atomic rename on
 match, mismatch -> <path>.bad-<stamp> kept aside and the file retried once. Per dataset: receipt.json (+ DONE when every
-file verified). Global guards, checked before every dataset: free space on the group Ceph >= floor (default 20 TB,
-PAUSED_FLOOR_<lane> written) and, only when --cap-tb is given, bytes claimed by all lanes <= cap (PAUSED_CAP_<lane>).
-There is no default cap (the 2 TB default was lifted on 2026-11-03; it paused lanes on other lanes' claims).
+file verified). Global guards, checked before every dataset: free space on the group shared storage >= floor (default 20 TB,
+PAUSED_FLOOR_<lane> written) and, only when --cap-tb is given, bytes claimed by all processing workers <= cap (PAUSED_CAP_<lane>).
+There is no default cap (the 2 TB default was lifted on 2026-11-03; it paused processing workers on other processing workers' claims).
 """
 import concurrent.futures as cf
 import hashlib
@@ -292,7 +292,7 @@ def fetch_file(f, target):
 def main():
     rows = [json.loads(x) for x in open(MAN) if x.strip()]
     rows = [r for r in rows if r.get('lane') == LANE and MINDS < r['total_bytes'] <= MAXDS or (MINDS == 0 and r.get('lane') == LANE and r['total_bytes'] == 0)]
-    rows.sort(key=lambda r: r['total_bytes'], reverse=bool(os.environ.get('LARGEST_FIRST')))   # helper lanes work from the other end
+    rows.sort(key=lambda r: r['total_bytes'], reverse=bool(os.environ.get('LARGEST_FIRST')))   # helper processing workers work from the other end
     log('lane', LANE, 'datasets', len(rows), 'bytes', sum(r['total_bytes'] for r in rows), 'cap', CAP, 'floor', FLOOR)
     for r in rows:
         key = claim_key(r['cid'])

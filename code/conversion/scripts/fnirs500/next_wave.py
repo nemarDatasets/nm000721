@@ -4,8 +4,8 @@
     python3 next_wave.py --auto CONTAINERS_DIR MANIFEST.jsonl LEDGER_DIR
 
 --auto (run after every decide pass by wave_loop.sh): queued = CONTAINERS_DIR/manifest/manifest-wave*.jsonl +
-CONTAINERS_DIR/manifest-recheck/manifest-r*.jsonl; new rows go to manifest-wave<N+1>.jsonl with lanes c<N+1>-<source>;
-nothing is written when no row is new. Prints {wave, path, rows, bytes, lanes}.
+CONTAINERS_DIR/manifest-recheck/manifest-r*.jsonl; new rows go to manifest-wave<N+1>.jsonl with processing workers c<N+1>-<source>;
+nothing is written when no row is new. Prints {wave, path, rows, bytes, workers}.
 
 MANIFEST.jsonl is manifest.py output for --class CONTAINER_TO_PEEK (current verify/verified.tsv). A row is kept when
 it has files, its cid and its dataset identity (common.dataset_identity: doi:/dataverse:/dryad:doi: spellings, case)
@@ -51,7 +51,7 @@ def write_next_wave(cdir, manifest, ledger):
     n = max(nums, default=0) + 1
     rows = next_wave(manifest, queued, ledger)
     if not rows:
-        return {'wave': None, 'path': None, 'rows': 0, 'bytes': 0, 'lanes': []}
+        return {'wave': None, 'path': None, 'rows': 0, 'bytes': 0, 'workers': []}
     for r in rows:
         r['lane'] = f'c{n}-' + (r.get('lane') or 'other').split('-', 1)[-1]
     path = os.path.join(cdir, 'manifest', f'manifest-wave{n}.jsonl')
@@ -60,7 +60,7 @@ def write_next_wave(cdir, manifest, ledger):
             f.write(json.dumps(r, ensure_ascii=False) + '\n')
     os.replace(path + '.tmp', path)
     return {'wave': n, 'path': path, 'rows': len(rows), 'bytes': sum(r.get('total_bytes') or 0 for r in rows),
-            'lanes': sorted({r['lane'] for r in rows})}
+            'workers': sorted({r['lane'] for r in rows})}
 
 
 if __name__ == '__main__' and sys.argv[1:2] == ['--auto']:

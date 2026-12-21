@@ -183,7 +183,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Original description (repository metadata, shortened)
 
-Brain activity (fNIRS) was recorded following a clinically-required heel lance procedure or innocuous mechanical stimulation of the limbs (heel and hand) at the bedside in the neonatal unit at University College London Hospitals. Files are in .nirs format for use with Homer2 open access software. [...]
+Brain activity (fNIRS) was recorded following a clinically-required heel lance procedure or innocuous mechanical stimulation of the limbs (heel and hand) at the bedside in the neonatal unit at University College London Hospitals. Files are in .nirs format for use with Homer2 open access software. (content shortened)
 
 ## Source
 

@@ -46,7 +46,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
 R5 = '<PATH_TO_DATA>/fnirs500-20261103'
-R6 = '<PATH_TO_DATA>/fnirs-bids-20261104'
+DATA_ROOT = '<PATH_TO_DATA>/fnirs-bids-20261104'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -425,7 +425,7 @@ def screen_file(path, rel, tokens):
 
 # ---------------------------------------------------------------- helpers
 def load_plan(pid):
-    for r in csv.DictReader(open(f'{R6}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
+    for r in csv.DictReader(open(f'{DATA_ROOT}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
         if r['id'] == pid:
             return r
     raise KeyError(pid)
@@ -512,7 +512,7 @@ def screen_code(text, tokens):
 # ---------------------------------------------------------------- prepare
 def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, review_dir=None):
     t0 = time.time()
-    W = f'{R6}<WORK_DIR>/{pid}'
+    W = f'{DATA_ROOT}<WORK_DIR>/{pid}'
     tree = tree or f'{W}/bids'
     plan = load_plan(pid)
     row = load_row(plan['cid'])
@@ -624,7 +624,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     wfile(files_dir, 'sourcedata/LICENCE-source.txt', '\n'.join(lic) + '\n')
     # ---- paper
     paper = {'decision': 'not_resolved'}
-    pdir = os.path.join(papers_dir or f'{R6}/enrich/papers', pid)
+    pdir = os.path.join(papers_dir or f'{DATA_ROOT}/enrich/papers', pid)
     try:
         paper = json.load(open(os.path.join(pdir, 'decision.json')))
     except (OSError, ValueError):
@@ -680,7 +680,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
                f'). Citation: {paper.get("title") or ""}, {paper.get("journal") or ""} {paper.get("year") or ""}, https://doi.org/{paper["paper_doi"]}.', '']
     wfile(files_dir, 'sourcedata/README', '\n'.join(sr) + '\n')
     # ---- code/
-    snap = f'{R6}/code/{conv_commit}/scripts'
+    snap = f'{DATA_ROOT}/code/{conv_commit}/scripts'
     code_files = []
     if os.path.isdir(snap):
         for sub in ('fnirs_bids', 'fnirs500'):
@@ -693,21 +693,21 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     else:
         rep['converter_snapshot'] = None
     for b in ('convert_gate.sh', 'runner.sh', 'fnirs_datescan.py', 'loadcheck.py', 'fnirs_deposit.sh'):
-        if os.path.exists(f'{R6}/bin/{b}'):
-            code_files.append((f'code/pipeline/{b}', f'{R6}/bin/{b}'))
+        if os.path.exists(f'{DATA_ROOT}/bin/{b}'):
+            code_files.append((f'code/pipeline/{b}', f'{DATA_ROOT}/bin/{b}'))
     for b in ('qc.py', 'enrich.py', 'enrich_paper.py'):
         code_files.append((f'code/pipeline/{b}', os.path.join(HERE, b)))
     # review + verification + gate
-    rv = review_dir or f'{R6}/reviews'
+    rv = review_dir or f'{DATA_ROOT}/reviews'
     for p in sorted(glob.glob(f'{rv}/{pid}.md') + glob.glob(f'{rv}/verify/*{pid}*') + glob.glob(f'{rv}/*/{pid}.md')):
         code_files.append((f'code/review/{os.path.relpath(p, rv).replace(os.sep, "__")}', p))
-    for b in ('gate_report.json', 'conversion_report.json', 'validator.json', 'subject_map.tsv'):
+    for b in ('gate_report.json', 'conversion_report.json', 'validator.json', 'participant_labels.tsv'):
         if os.path.exists(f'{W}/conv/{b}'):
             code_files.append((f'code/review/conv_{b}', f'{W}/conv/{b}'))
     for b in ('REVIEW_PASS', 'GATE', 'VERIFY_OK'):
         if os.path.exists(f'{W}/{b}'):
             code_files.append((f'code/review/{b}.txt', f'{W}/{b}'))
-    lc = f'{R6}/loadcheck/{pid}.json'
+    lc = f'{DATA_ROOT}/loadcheck/{pid}.json'
     if os.path.exists(lc):
         code_files.append(('code/review/loadcheck.json', lc))
     # census + plan inputs of this dataset (for run.sh)
@@ -723,11 +723,11 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     wfile(files_dir, 'code/conversion/inputs/census_row.json', json.dumps(row, indent=1))
     wfile(files_dir, 'code/conversion/run.sh', RUN_SH.format(pid=pid, commit=conv_commit, srcname=srcname, src=src))
     wfile(files_dir, 'code/conversion/reproduce.py', REPRODUCE_PY)
-    req = f'{R6}/enrich/requirements.txt'
+    req = f'{DATA_ROOT}/enrich/requirements.txt'
     if os.path.exists(req):
         code_files.append(('code/conversion/requirements.txt', req))
     # qc
-    qd = qc_dir or f'{R6}/qc/ds/{pid}'
+    qd = qc_dir or f'{DATA_ROOT}/qc/ds/{pid}'
     for b in ('units.json', 'channels.json', 'recordings.tsv', 'channels_distribution.png', 'channels_quality.png', 'channels_sd_heatmap.png'):
         if os.path.exists(os.path.join(qd, b)):
             code_files.append((f'code/qc/{b}', os.path.join(qd, b)))
@@ -873,7 +873,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     return rep
 
 
-NAMES = f'{R6}/names/names.tsv'
+NAMES = f'{DATA_ROOT}/names/names.tsv'
 
 
 def lookup_name(pid):
@@ -926,7 +926,7 @@ def processing_config(pid, tree, qd):
         pass
     conds = [k for k, _ in ttypes.most_common(40)]
     rest = bool(tasks) and all(re.search(r'(?i)rest', t) for t in tasks)
-    L = [f'# MNE-BIDS-Pipeline-style settings for {pid} (generated by the enrich lane; edit for your analysis).',
+    L = [f'# MNE-BIDS-Pipeline-style settings for {pid} (generated by the enrichment pipeline; edit for your analysis).',
          '# Run: python code/processing/fnirs_pipeline.py --config code/processing/config.py', '',
          "bids_root = '../..'                 # this deposit's root, relative to this file",
          'deriv_root = None                   # default: <bids_root>/derivatives/fnirs-pipeline',
@@ -947,7 +947,7 @@ def processing_config(pid, tree, qd):
 
 
 def qc_readme(u, c):
-    L = ['# Quality checks of this copy (enrich lane, qc.py)', '',
+    L = ['# Quality checks of this copy (enrichment pipeline, qc.py)', '',
          '## Units (units.json)', '',
          f'- Verdict: {u["verdict"]} ({u["n_read"]} of {u["n_recordings"]} recordings read).']
     for k, v in u['by_type'].items():
@@ -985,7 +985,7 @@ python "$HERE/reproduce.py" --id {pid} --source "$ROOT/sourcedata/{srcname}" --i
   --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/{pid}.json" --commit {commit}
 '''
 
-REPRODUCE_PY = r'''"""Run fnirs_bids.convert with the bundled census inputs and sourcedata/ as the release root (enrich lane)."""
+REPRODUCE_PY = r'''"""Run fnirs_bids.convert with the bundled census inputs and sourcedata/ as the release root (enrichment pipeline)."""
 import argparse, json, os, sys
 ap = argparse.ArgumentParser()
 for k in ('--id', '--source', '--inputs', '--out', '--work', '--config', '--commit'):

@@ -251,7 +251,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
         L.append('## Original description (repository metadata, shortened)\n')
         dsc = scrub(row['description_short'].strip())
         if dsc.endswith('...'):
-            dsc = dsc[:-3].rstrip() + ' [...]'
+            dsc = dsc[:-3].rstrip() + ' (content shortened)'
         L.append(dsc + '\n')
     L.append('## Source\n')
     L.append(f"- Repository: {row.get('repository')} ({row.get('cid')})")
@@ -266,7 +266,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
         L.append(f"- Publication year: {row['publication_year']}")
     lic = cfg.get('license') or row.get('licence') or 'unknown'
     L.append(f"- Licence stated by the source: {lic}" + (f" ({row['licence_url']})" if _v(row, 'licence_url') else '')
-             + ('' if known(lic) else ' (no licence stated; dataset copy, not for redistribution)'))
+             + ('' if known(lic) else ' (no licence stated; dataset copy, follow source licence terms)'))
     if not cfg.get('license') and (lic == 'custom' or (known(lic) and licence(row) == 'LicenseRef-source-terms')):
         L.append('- The source uses its own terms (not an SPDX licence); dataset_description.json therefore says '
                  'LicenseRef-source-terms. Read the terms at the source before any reuse.')

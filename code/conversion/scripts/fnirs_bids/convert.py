@@ -4,7 +4,7 @@ Usage (inside a managed environment Job):
   python -m fnirs_bids.convert --id <plan id> --out <bids dir> --work <work dir> [--config configs/<id>.json]
          [--commit <sha>] [--limit N]
 
-Inputs: R6/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
+Inputs: DATA_ROOT/plan/plan.tsv row, census row (fnirs_datasets_papers.csv) and the census measure record listing every
 recording (virtual path, format, fingerprint). The download tree is read-only; archive members are staged in --work.
 Outputs: the BIDS tree; <work>/conversion_report.json (per-recording round-trip, events and channel checks);
 <work>/forbidden_tokens.txt (pseudonymised source codes for the privacy screen, mode 600, never deposited).
@@ -35,7 +35,7 @@ from .snirf_io import read_snirf, sanitized_copy, source_event_rows, write_snirf
 from .stage import Stager
 
 R5 = '<PATH_TO_DATA>/fnirs500-20261103'
-R6 = '<PATH_TO_DATA>/fnirs-bids-20261104'
+DATA_ROOT = '<PATH_TO_DATA>/fnirs-bids-20261104'
 CENSUS = f'{R5}/census/fnirs_datasets_papers.csv'
 RECDIR = f'{R5}/census/measure3/rec'
 FORMAT_PRIORITY = ['snirf', 'nirs', 'nirx']
@@ -53,7 +53,7 @@ def load_row(cid):
 
 
 def load_plan(pid):
-    for r in csv.DictReader(open(f'{R6}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
+    for r in csv.DictReader(open(f'{DATA_ROOT}/plan/plan.tsv', encoding='utf-8'), delimiter='\t'):
         if r['id'] == pid:
             return r
     raise KeyError(pid)
@@ -832,9 +832,9 @@ def main(argv=None):
     with open(tf, 'w', encoding='utf-8') as f:
         f.write('\n'.join(sorted(lab.tokens)) + ('\n' if lab.tokens else ''))
     os.chmod(tf, 0o600)
-    with open(os.path.join(a.work, 'subject_map.tsv'), 'w', encoding='utf-8') as f:
+    with open(os.path.join(a.work, 'participant_labels.tsv'), 'w', encoding='utf-8') as f:
         f.write('source_code\tbids_label\n' + ''.join(f'{k}\t{v}\n' for k, v in sorted(lab.map.items())))
-    os.chmod(os.path.join(a.work, 'subject_map.tsv'), 0o600)
+    os.chmod(os.path.join(a.work, 'participant_labels.tsv'), 0o600)
     print(f"converted ok={n_ok}/{len(planned)} subjects={len(subs)} hours={report['hours']} "
           f"errors={len(report['errors'])} seconds={report['seconds']}")
     if report['rt_all']:
