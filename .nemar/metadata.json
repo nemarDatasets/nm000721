@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA",
-  "description": "This dataset provides raw continuous-wave fNIRS recordings from 32 human neonates, collected to map cortical responses to nociceptive and tactile stimulation in the somatosensory cortex. Infants underwent hand and heel touch and heel lance procedures, with 42-channel recordings at 10 Hz (780/850 nm). It is a BIDS-NIRS (SNIRF 1.1) conversion of the public Figshare release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 8 sources and 8 detectors (42 channels, 780/850 nm, 10 Hz) in infants during the HandHeelTouch and HeelLance tasks. Source Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling, preserving samples, time vectors, channels, and event markers.",
+  "description": "This dataset contains raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 32 human neonates, collected to map cortical responses to nociceptive and tactile stimulation. Recordings cover two tasks, HandHeelTouch and HeelLance, and were acquired with 8 sources and 8 detectors (42 channels) at 780/850 nm and 10 Hz. The data are a BIDS-NIRS (SNIRF 1.1) conversion of the public Figshare release, with event markers preserved.",
+  "methods_description": "Infant fNIRS recordings were acquired with 8 sources and 8 detectors (42 channels) at 780 and 850 nm and a 10 Hz sampling rate. Original Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling, preserving samples, time vectors, channel lists, and event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,19 +29,25 @@
       "term": "fNIRS"
     },
     {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Nociception",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D059225"
+    },
+    {
+      "term": "Somatosensory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
+    },
+    {
       "term": "neonate"
     },
     {
-      "term": "nociception"
-    },
-    {
-      "term": "somatosensory cortex"
-    },
-    {
       "term": "pain"
-    },
-    {
-      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -68,7 +74,7 @@
     {
       "identifier": "10.1101/2021.07.29.454164",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -98,12 +104,11 @@
     ".json",
     ".md",
     ".py",
-    ".pyc",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "b546d11cc0bb4adb2eafb650dc0cd574d8c3f991f5db7292354e77a6a9c916d3"
+  "source_hash": "aec8a83010f5d00c6cb58de3d9961cc7f904c089c80a2ee73a563731217e037a"
 }
