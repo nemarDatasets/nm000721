@@ -2,6 +2,7 @@
 	- Removed README and participants.json references to source files that are no longer in this copy; the source release is cited by DOI instead.
 	- Added an Events section and corrected the description of the value column: it is the source stimulus amplitude, not a condition code. No event value was changed.
 	- Quoted the ethics statement in the README and kept the signal-quality report in regular Git through .gitattributes.
+	- Replaced a personal contact address in the conversion scripts with a placeholder.
 
 1.0.24	2026-12-21
 	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.

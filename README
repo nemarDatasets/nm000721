@@ -1,6 +1,6 @@
 # Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA
 
-The original source files are not part of this NEMAR copy (the `sourcedata/` folder was removed on 2026-12-25); they remain available at https://doi.org/10.6084/m9.figshare.13252388.v3.
+The original source files are not part of this NEMAR copy (they were removed on 2026-12-25); they remain available at https://doi.org/10.6084/m9.figshare.13252388.v3.
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1101%2F2021.07.29.454164-blue)](https://doi.org/10.1101/2021.07.29.454164)
 
@@ -24,7 +24,7 @@ This repository contains a BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the pu
 
 The source Homer `.nirs` recordings were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling. The conversion preserved samples, time vectors, channel lists, and event markers. Conversion code, inputs, checks, review reports, and processing configuration are under `code/`.
 
-To re-run the conversion, first download the source release into `sourcedata/figshare_13252388/`.
+Re-running the conversion needs the source release, which has to be downloaded first; `code/conversion/run.sh` shows where it is expected.
 
 ## Events
 
