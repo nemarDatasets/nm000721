@@ -1,5 +1,7 @@
 # Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1101%2F2021.07.29.454164-blue)](https://doi.org/10.1101/2021.07.29.454164)
 
 This repository contains a BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the public Figshare release. Please cite the original release and associated paper.
