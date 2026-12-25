@@ -1,6 +1,6 @@
 # Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files are not part of this NEMAR copy (the `sourcedata/` folder was removed on 2026-12-25); they remain available at https://doi.org/10.6084/m9.figshare.13252388.v3.
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1101%2F2021.07.29.454164-blue)](https://doi.org/10.1101/2021.07.29.454164)
 
@@ -24,11 +24,19 @@ This repository contains a BIDS-NIRS (BIDS 1.10, SNIRF 1.1) conversion of the pu
 
 The source Homer `.nirs` recordings were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling. The conversion preserved samples, time vectors, channel lists, and event markers. Conversion code, inputs, checks, review reports, and processing configuration are under `code/`.
 
-The retained source inventory and screening log are under `sourcedata/figshare_13252388/`; the preprint text and its licence are under `sourcedata/paper/`.
+To re-run the conversion, first download the source release into `sourcedata/figshare_13252388/`.
 
-## Participants and ethics
+## Events
 
-`participants.tsv` contains the 32 converted subjects and six demographic columns described by `participants.json`. Each subject is one infant test occasion. The study ethics and consent statement is recorded in `dataset_description.json`.
+`trial_type` holds the condition name stored in the source file: `Foot tap` (184 events), `Hand tap` (117), `Foot brush` (80), `Lance` (12) and `Control` (10). `value` holds the stimulus amplitude stored in the source file; it is not a condition code. It is 1.0 for 361 events and -1.0 for 42 events (`Foot tap` 23, `Hand tap` 15, `Foot brush` 4). In Homer files, -1 conventionally marks a stimulus that was excluded by the user; the source release does not state this explicitly.
+
+## Participants
+
+`participants.tsv` contains the 32 converted subjects and six demographic columns described by `participants.json`. Each subject is one infant test occasion.
+
+## Ethics
+
+Statement recorded in `dataset_description.json`: "Ethical approval for this study was given by the NHS Health Research Authority (London - Surrey Borders) and the study conformed to the standards set by the Declaration of Helsinki. Informed written parental consent was obtained before each study (REC no: 11/LO/0350; NIHR Portfolio Study ID: 12036)."
 
 ## Quality checks
 
@@ -136,15 +144,6 @@ The tracked QC summaries report 32 of 32 recordings read successfully, 42 `NIRSC
 - `code/summary.json`
 - `code/track2/wave_ab.json`
 - `code/track2/wave_dce.json`
-
-### `sourcedata/`
-
-- `sourcedata/LICENCE-source.txt`
-- `sourcedata/README`
-- `sourcedata/figshare_13252388/EXCLUDED.tsv`
-- `sourcedata/figshare_13252388/MANIFEST.tsv`
-- `sourcedata/paper/10.1101_20210729.454164.txt`
-- `sourcedata/paper/LICENSE.txt`
 
 ### Subject NIRS files
 

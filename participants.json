@@ -4,27 +4,27 @@
   },
   "apgar_5min": {
     "Description": "Apgar score at 5 minutes, as given per participant by the source table",
-    "Source": "Per-participant values from the source table sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 1 'Lance', column 'Apgar 5min'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Apgar 5min'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Apgar 5min'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'Apgar 5min'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Apgar 5min'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Apgar 5min') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
   },
   "birth_weight_g": {
-    "Description": "Birth weight in grams, as given per participant by the source table (column 'Birth weight'); the deposit paper sourcedata/paper/10.7554_elife.71655.pdf, page 8, Table 1 (line 45 of the pypdf 7.0.1 text of the page) gives 'Birth weight (g)'",
+    "Description": "Birth weight in grams, as given per participant by the source table (column 'Birth weight'); the associated paper (doi:10.7554/elife.71655), page 8, Table 1 gives 'Birth weight (g)'",
     "Units": "g",
-    "Source": "Per-participant values from the source table sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 1 'Lance', column 'Birth weight'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Birth weight'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Birth weight'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'Birth weight'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Birth weight'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Birth weight') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
   },
   "gestational_age_weeks": {
-    "Description": "Gestational age at birth in weeks, as given per participant (test occasion) by the source table (column 'Gestational age'); the deposit paper sourcedata/paper/10.7554_elife.71655.pdf, page 8, Table 1 legend (line 50 of the pypdf 7.0.1 text of the page) defines GA as 'weeks from the first day of the mothers last menstrual cycle to birth'",
+    "Description": "Gestational age at birth in weeks, as given per participant (test occasion) by the source table (column 'Gestational age'); the associated paper (doi:10.7554/elife.71655), page 8, Table 1 legend defines GA as 'weeks from the first day of the mothers last menstrual cycle to birth'",
     "Units": "week",
-    "Source": "Per-participant values from the source table sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 1 'Lance', column 'Gestational age'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Gestational age'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Gestational age'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'Gestational age'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Gestational age'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Gestational age') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
   },
   "postmenstrual_age_weeks": {
     "Description": "Postmenstrual age at the test occasion in weeks, as given per participant by the source table (column 'Postmenstrual age') (unit identified from the values; not stated in the source table, the deposit README or its paper text)",
     "Units": "week",
-    "Source": "Per-participant values from the source table sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 1 'Lance', column 'Postmenstrual age'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Postmenstrual age'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Postmenstrual age'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'Postmenstrual age'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Postmenstrual age'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Postmenstrual age') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
   },
   "postnatal_age_days": {
-    "Description": "Postnatal age at the test occasion in days, as given per participant by the source table (column 'PNA'); the deposit paper sourcedata/paper/10.7554_elife.71655.pdf, page 8, Table 1 legend (line 51 of the pypdf 7.0.1 text of the page) defines PNA as 'postnatal age (days since birth)'",
+    "Description": "Postnatal age at the test occasion in days, as given per participant by the source table (column 'PNA'); the associated paper (doi:10.7554/elife.71655), page 8, Table 1 legend defines PNA as 'postnatal age (days since birth)'",
     "Units": "day",
-    "Source": "Per-participant values from the source table sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 1 'Lance', column 'PNA'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 2 'Foot tap', column 'PNA'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 3 'Hand tap', column 'PNA'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'PNA'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'PNA'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'PNA') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
   },
   "sex": {
     "Description": "Sex of the participant, as given per participant by the source table",
@@ -32,6 +32,6 @@
       "M": "male",
       "F": "female"
     },
-    "Source": "Per-participant values from the source table sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 1 'Lance', column 'Sex'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Sex'); sourcedata/figshare_13252388/NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Sex'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'Sex'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Sex'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Sex') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
   }
 }

@@ -1,82 +1,87 @@
+1.0.25	2026-12-25
+	- Removed README and participants.json references to source files that are no longer in this copy; the source release is cited by DOI instead.
+	- Added an Events section and corrected the description of the value column: it is the source stimulus amplitude, not a condition code. No event value was changed.
+	- Quoted the ethics statement in the README and kept the signal-quality report in regular Git through .gitattributes.
+
 1.0.24	2026-12-21
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Remove compiled __pycache__ bytecode files from code/.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- Remove compiled __pycache__ bytecode files from code/.
 
 1.0.23	2026-12-21
-  - Scrubbed internal workflow identifiers from code and NeuralReport artifacts, clarified the fNIRS channel type, and retained the complete tracked directory layout.
+	- Scrubbed internal workflow identifiers from code and NeuralReport artifacts, clarified the fNIRS channel type, and retained the complete tracked directory layout.
 
 1.0.22	2026-12-20
-  - Reconciled README Directory layout with every tracked file on disk, including code/, sourcedata/, NeuralReport, and all 32 subject NIRS directories.
-  - Updated dataset_description.json Version to 1.0.22 and retained the verified 32-subject, 0-session, 32-recording dataset facts.
+	- Reconciled README Directory layout with every tracked file on disk, including code/, sourcedata/, NeuralReport, and all 32 subject NIRS directories.
+	- Updated dataset_description.json Version to 1.0.22 and retained the verified 32-subject, 0-session, 32-recording dataset facts.
 
 1.0.21	2026-12-20
-  - Replaced the root publication licence with the official byte-exact NEMAR CC-BY-4.0 LICENSE.
-  - Scrubbed code/ and sourcedata/ of workstation, cluster, scratch, login, worker, and private-copy identifiers; neutralized generated provenance and kept converter references within code/.
-  - Updated dataset_description.json Version to 1.0.21 and removed internal tags from GeneratedBy.
-  - Rewrote README to match the dataset Name and tracked layout, documenting 32 subjects, 0 sessions, 32 SNIRF recordings, 42 channels per recording, and 10 Hz sampling.
-  - All recordings and files under code/ and sourcedata/ remain retained.
+	- Replaced the root publication licence with the official byte-exact NEMAR CC-BY-4.0 LICENSE.
+	- Scrubbed code/ and sourcedata/ of workstation, cluster, scratch, login, worker, and private-copy identifiers; neutralized generated provenance and kept converter references within code/.
+	- Updated dataset_description.json Version to 1.0.21 and removed internal tags from GeneratedBy.
+	- Rewrote README to match the dataset Name and tracked layout, documenting 32 subjects, 0 sessions, 32 SNIRF recordings, 42 channels per recording, and 10 Hz sampling.
+	- All recordings and files under code/ and sourcedata/ remain retained.
 
 1.0.20	2026-12-11
-  - Pinned the source release as Figshare Version 3 and recorded the complete ethics statement.
-  - Added regular-Git attributes and the four-file NeuralReport quality summary.
-  - Reconciled README and sourcedata documentation with the tracked BIDS tree.
+	- Pinned the source release as Figshare Version 3 and recorded the complete ethics statement.
+	- Added regular-Git attributes and the four-file NeuralReport quality summary.
+	- Reconciled README and sourcedata documentation with the tracked BIDS tree.
 
 1.0.19	2026-12-06
-  - Added event-code descriptions and levels to the event metadata.
+	- Added event-code descriptions and levels to the event metadata.
 
 1.0.18	2026-12-05
-  - Removed redundant upstream source files, normalized the source DOI, and added citation, licence, ethics, and at-a-glance documentation.
+	- Removed redundant upstream source files, normalized the source DOI, and added citation, licence, ethics, and at-a-glance documentation.
 
 1.0.17	2026-11-30
-  - Corrected README, sourcedata, code, and QC documentation to describe only files present in the repository.
+	- Corrected README, sourcedata, code, and QC documentation to describe only files present in the repository.
 
 1.0.16	2026-11-29
-  - Set the README title to the dataset Name.
+	- Set the README title to the dataset Name.
 
 1.0.15	2026-11-29
-  - Converted source spreadsheets to tab-separated text and removed the spreadsheet originals.
+	- Converted source spreadsheets to tab-separated text and removed the spreadsheet originals.
 
 1.0.14	2026-11-29
-  - Set the dataset Name to the upstream title and cleaned archive debris and non-data documents.
+	- Set the dataset Name to the upstream title and cleaned archive debris and non-data documents.
 
 1.0.13	2026-11-29
-  - Added file counts, participant-column documentation, and dated version history.
+	- Added file counts, participant-column documentation, and dated version history.
 
 1.0.12	2026-11-19
-  - Removed unpublished-status wording; documented the source licence.
+	- Removed unpublished-status wording; documented the source licence.
 
 1.0.11	2026-11-18
-  - Updated the source-licence note for redistribution under CC-BY-4.0.
+	- Updated the source-licence note for redistribution under CC-BY-4.0.
 
 1.0.10	2026-11-18
-  - Added the root official CC-BY-4.0 LICENSE and recorded the dataset version.
+	- Added the root official CC-BY-4.0 LICENSE and recorded the dataset version.
 
 1.0.9	2026-11-18
-  - Removed private-copy wording from dataset documentation.
+	- Removed private-copy wording from dataset documentation.
 
 1.0.8	2026-11-17
-  - Corrected the description of source files retained in the repository.
+	- Corrected the description of source files retained in the repository.
 
 1.0.7	2026-11-14
-  - Relocated participant-code provenance into sourcedata documentation.
+	- Relocated participant-code provenance into sourcedata documentation.
 
 1.0.6	2026-11-14
-  - Pointed GeneratedBy to the conversion code kept in this repository.
+	- Pointed GeneratedBy to the conversion code kept in this repository.
 
 1.0.5	2026-11-13
-  - Removed internal tool names from paper-match notes.
+	- Removed internal tool names from paper-match notes.
 
 1.0.4	2026-11-11
-  - Added participant demographic columns and provenance for the enrichment.
+	- Added participant demographic columns and provenance for the enrichment.
 
 1.0.3	2026-11-10
-  - Added source-record funding information.
+	- Added source-record funding information.
 
 1.0.2	2026-11-08
-  - Added paper matching, preprint text, BIDS metadata, and manufacturer fields.
+	- Added paper matching, preprint text, BIDS metadata, and manufacturer fields.
 
 1.0.1	2026-11-05
-  - Added conversion review, QC summaries, sourcedata documentation, and the initial BIDS-NIRS enrichment.
+	- Added conversion review, QC summaries, sourcedata documentation, and the initial BIDS-NIRS enrichment.
 
 1.0.0	2026-11-03
-  - Initial BIDS-NIRS conversion of the public Figshare release.
+	- Initial BIDS-NIRS conversion of the public Figshare release.

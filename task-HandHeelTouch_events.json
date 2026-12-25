@@ -14,7 +14,7 @@
     "LongName": "Event category"
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file",
+    "Description": "Stimulus amplitude stored in the source file; not a condition code (the condition is in trial_type). -1.0 conventionally marks a stimulus excluded by the user in Homer files; the source release does not state this explicitly.",
     "LongName": "Event marker value"
   }
 }
