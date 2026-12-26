@@ -3,7 +3,7 @@
 These files document the original conversion. Later enrichment added participant fields and updated the event descriptions. The temporary work directory used by the converter must remain separate from the output dataset.
 
 - conversion/scripts/ contains the converter based on revision 911207ec88 and the configuration in conversion/scripts/fnirs_bids/configs/figshare_13252388.json. The scripts have been edited to remove local paths and contact information.
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
+- conversion/inputs/: the source metadata and conversion plan. The reproduction script reads the recording list directly from the Figshare ZIP and checks the task and participant counts.
 - conversion/run.sh: re-runs the conversion into a new directory, after the source release has been downloaded (it is not included in this copy; run.sh shows where it is expected) (python + requirements.txt).
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.

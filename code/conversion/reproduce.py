@@ -19,7 +19,25 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+# Build the input list from the pinned Figshare archive at conversion time.
+import re
+import zipfile
+
+def inventory(root):
+    archive = 'Raw NIRS files.zip'
+    with zipfile.ZipFile(os.path.join(root, archive)) as z:
+        names = sorted(n for n in z.namelist() if n.lower().endswith('.nirs')
+                       and not n.startswith('__MACOSX/') and not os.path.basename(n).startswith('._'))
+    pattern = re.compile(r'Raw NIRS files/(Hand_Heel Touch|Heel Lance)/([0-9]{6})[0-9]*[.]nirs')
+    matches = [pattern.fullmatch(n) for n in names]
+    if (len(names) != 32 or not all(matches)
+            or len({m[2] for m in matches}) != 32
+            or sum(m[1] == 'Heel Lance' for m in matches) != 11):
+        raise ValueError('Unexpected recording inventory. Check the Figshare v3 archive.')
+    return {'recordings': [{'format': 'nirs', 'path': archive + '!' + n} for n in names],
+            'exts': {'nirs': len(names), 'xlsx': int(os.path.isfile(os.path.join(root, 'NIRS demographics.xlsx')))}}
+
+meas = inventory(src)
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas
