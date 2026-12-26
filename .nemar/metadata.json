@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA",
-  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset from 32 human infants, recorded to map cortical responses to nociceptive and tactile stimulation in the neonatal somatosensory cortex. Tasks include hand and foot tapping, brushing, and heel lance, with 403 events across 32 recordings. Data were recorded at 10 Hz with 8 sources and 8 detectors at 780 and 850 nm, and converted from Homer .nirs files to SNIRF 1.1 without filtering or resampling.",
-  "methods_description": "Continuous-wave fNIRS (8 sources, 8 detectors, 42 channels, 780/850 nm, 10 Hz) was recorded in infants during the HandHeelTouch and HeelLance tasks. The source Homer .nirs files were converted to SNIRF 1.1 and BIDS without filtering, resampling, cropping or rescaling.",
+  "description": "This dataset provides a BIDS-NIRS conversion of continuous-wave fNIRS recordings from 32 human neonates. Infants received tactile and noxious stimuli (hand and foot taps, foot brushing, and heel lance) while hemodynamic responses were recorded over the somatosensory cortex. The data were used to map widespread nociceptive responses in the neonatal somatosensory cortex.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with 8 sources and 8 detectors (780/850 nm), giving 42 channels per recording. Tasks were HandHeelTouch and HeelLance. Source Homer .nirs files were converted to SNIRF 1.1 without filtering, resampling, cropping, or rescaling. Events include foot tap, hand tap, foot brush, lance, and control stimuli.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,13 +35,19 @@
       "term": "nociception"
     },
     {
-      "term": "somatosensory cortex"
+      "term": "Somatosensory Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
     },
     {
-      "term": "pain"
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
     },
     {
-      "term": "infant"
+      "term": "Infant, Newborn",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007231"
     }
   ],
   "related_identifiers": [
@@ -68,7 +74,7 @@
     {
       "identifier": "10.1101/2021.07.29.454164",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -104,5 +110,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1f48fd77bbc86f4d3ad6b5920a63fc36933c6b6c8d758480e43c3fc22dedb461"
+  "source_hash": "e81430e5f9428b967ce4d5a275020d70107d49aa8020c3c6802bdd5699aa5dc2"
 }
