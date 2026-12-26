@@ -38,3 +38,7 @@ The following excerpt comes from the human subjects statement in the eLife paper
 ## Conversion and quality checks
 
 The conversion script `code/conversion/run.sh` expects a separately downloaded source release. The original conversion checks in `code/review/conv_conversion_report.json` compare sample values and time vectors for all 32 recordings. The [NeuralReport summary](derivatives/neuralreport/README.md) and [HTML report](derivatives/neuralreport/report.html) describe signal quality.
+
+## History note
+
+An earlier commit contained `sourcedata/subject_map.tsv` with identical codes in both columns (no external or identifying mapping); it has been removed from the current `HEAD`.
