@@ -41,4 +41,4 @@ The conversion script `code/conversion/run.sh` expects a separately downloaded s
 
 ## History note
 
-An earlier commit contained `sourcedata/subject_map.tsv` with identical codes in both columns (no external or identifying mapping); it has been removed from the current `HEAD`.
+An earlier commit contained a subject mapping table with identical codes in both columns (no external or identifying mapping); it has been removed from the current revision.
