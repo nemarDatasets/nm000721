@@ -28,11 +28,11 @@ Re-running the conversion needs the source release, which has to be downloaded f
 
 ## Events
 
-`trial_type` holds the condition name stored in the source file: `Foot tap` (184 events), `Hand tap` (117), `Foot brush` (80), `Lance` (12) and `Control` (10). `value` holds the stimulus amplitude stored in the source file; it is not a condition code. It is 1.0 for 361 events and -1.0 for 42 events (`Foot tap` 23, `Hand tap` 15, `Foot brush` 4). In Homer files, -1 conventionally marks a stimulus that was excluded by the user; the source release does not state this explicitly.
+`trial_type` holds the condition name stored in the source file: `Foot tap` (184 events), `Hand tap` (117), `Foot brush` (80), `Lance` (12) and `Control` (10). `value` holds the stimulus amplitude stored in the source file; it is not a condition code. It is 1.0 for 361 events and -1.0 for 42 events (`Foot tap` 23, `Hand tap` 15, `Foot brush` 4). Homer stores an excluded trigger as -1. The Figshare record explains the exclusions: "Triggers currently 'excluded' (dashed lines) during heel or hand touches, denote those during which movement of the baby was observed." It also notes that accidental triggers made during recording were removed before release.
 
 ## Participants
 
-`participants.tsv` contains the 32 converted subjects and six demographic columns described by `participants.json`. Each subject is one infant test occasion.
+`participants.tsv` contains the 32 converted subjects and six demographic columns described by `participants.json`. Each subject is one infant; the paper reports the same number of infants (32, of whom 12 are female). The subject labels are the numeric codes used in the public Figshare release.
 
 ## Ethics
 

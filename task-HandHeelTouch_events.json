@@ -14,7 +14,7 @@
     "LongName": "Event category"
   },
   "value": {
-    "Description": "Stimulus amplitude stored in the source file; not a condition code (the condition is in trial_type). -1.0 conventionally marks a stimulus excluded by the user in Homer files; the source release does not state this explicitly.",
+    "Description": "Stimulus amplitude stored in the source file; not a condition code (the condition is in trial_type). Homer stores an excluded trigger as -1.0. The Figshare record states: \"Triggers currently 'excluded' (dashed lines) during heel or hand touches, denote those during which movement of the baby was observed.\"",
     "LongName": "Event marker value"
   }
 }

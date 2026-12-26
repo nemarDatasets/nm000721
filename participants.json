@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label, one per infant: the numeric code used in the public Figshare release"
   },
   "apgar_5min": {
     "Description": "Apgar score at 5 minutes, as given per participant by the source table",

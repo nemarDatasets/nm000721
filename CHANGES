@@ -1,3 +1,7 @@
+1.0.26	2026-12-26
+	- Corrected the README and task event sidecars: the Figshare record does explain the excluded (-1.0) triggers as touches during which the baby moved. No event value was changed.
+	- README and participants.json now state that each subject is one infant and that the labels are the numeric codes of the public release.
+
 1.0.25	2026-12-25
 	- Removed README and participants.json references to source files that are no longer in this copy; the source release is cited by DOI instead.
 	- Added an Events section and corrected the description of the value column: it is the source stimulus amplitude, not a condition code. No event value was changed.
