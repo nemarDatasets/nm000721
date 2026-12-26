@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA",
-  "description": "Raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 32 newborn infants, converted to BIDS-NIRS in SNIRF format. Recordings were made during tactile stimulation (hand and heel touch) and clinically required heel lance, to map nociceptive and touch-evoked haemodynamic responses in the neonatal somatosensory cortex. The dataset includes event markers and basic demographic information.",
-  "methods_description": "Data were recorded at 10 Hz with a Gowerlabs NTS system and a custom EasyCap textile cap, using eight sources and eight detectors forming 21 source-detector pairs at 780 and 850 nm (42 channels). Original Homer recordings were converted to SNIRF 1.1 without filtering or resampling. Two tasks were recorded: HandHeelTouch (21 infants) and HeelLance (11 infants).",
+  "description": "Raw continuous-wave fNIRS recordings from 32 newborn infants, collected to map cortical haemodynamic responses to nociceptive and tactile stimulation in the neonatal somatosensory cortex. Two tasks are included: hand/heel touch and tap or brush stimulation, and clinically required heel lance. The data are a BIDS-NIRS (SNIRF) conversion of the public Figshare release.",
+  "methods_description": "Recordings were acquired at 10 Hz with a Gowerlabs NTS system and a custom EasyCap textile cap. The cap had eight sources and eight detectors forming 21 source-detector pairs, each measured at 780 and 850 nm, giving 42 channels. Homer recordings were converted to SNIRF 1.1 without filtering or resampling. Events include stimulus triggers, with movement-affected triggers flagged as excluded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,17 +38,17 @@
       "term": "somatosensory cortex"
     },
     {
-      "term": "pain"
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
     },
     {
-      "term": "Infant",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
+      "term": "heel lance"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Infant, Newborn",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007231"
     }
   ],
   "related_identifiers": [
@@ -111,5 +111,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a020215b1c6113906ae53c1b7f3917705f58b9d7cdbb4504e98d3441a411d1c5"
+  "source_hash": "77703cd1db70eb4cd8a7351d048eafd6e7746e5c9eadf0a4e6f31b43275d2539"
 }
