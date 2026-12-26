@@ -1,3 +1,7 @@
+1.0.27	2026-12-26
+	- Documented the two source folders, the omitted archive and workbook, public numeric labels and the 21 optical pairs that yield 42 intensity channels.
+	- Replaced the file-by-file README inventory with task and event totals and refreshed NeuralReport. Clarified the scope of the conversion scripts in code/README.
+
 1.0.26	2026-12-26
 	- Corrected the README and task event sidecars: the Figshare record does explain the excluded (-1.0) triggers as touches during which the baby moved. No event value was changed.
 	- README and participants.json now state that each subject is one infant and that the labels are the numeric codes of the public release.

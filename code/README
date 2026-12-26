@@ -1,6 +1,8 @@
 # code/ of this NEMAR deposit
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit 911207ec88 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/figshare_13252388.json when one was used).
+These files document the original conversion. Later enrichment added participant fields and updated the event descriptions. The temporary work directory used by the converter must remain separate from the output dataset.
+
+- conversion/scripts/ contains the converter based on revision 911207ec88 and the configuration in conversion/scripts/fnirs_bids/configs/figshare_13252388.json. The scripts have been edited to remove local paths and contact information.
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
 - conversion/run.sh: re-runs the conversion into a new directory, after the source release has been downloaded (it is not included in this copy; run.sh shows where it is expected) (python + requirements.txt).
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.

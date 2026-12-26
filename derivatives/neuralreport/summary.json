@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-11T06:14:14+00:00",
+  "generated_at": "2026-12-26T13:08:56+00:00",
   "dataset_id": "nm000721",
   "dataset_title": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA",
   "modality": "fnirs",
@@ -206,14 +206,14 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261211T061357Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261226T130840Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
       "primary_kind": null,
       "spatial": null,
       "tier": "light",
-      "tier_description": "3 participants, fast iteration",
+      "tier_description": "3 participants, batch, fast iteration",
       "tier_query": "subject_index < 3",
       "projection": null,
       "task_name": null
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "119b8b63b21bfa28",
+      "cache_root": "91cb567e5cab7cc6",
       "complete": true
     },
-    "generated_at": "2026-12-11T06:13:57+00:00",
-    "invocation_id": "004c95297fdc4c2ebf011cf4c986c4db",
+    "generated_at": "2026-12-26T13:08:40+00:00",
+    "invocation_id": "db49a0c4bbd94b98ad2a9c07c77c8966",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0003081411123275757,
-        "overview": 0.0009278059005737305,
-        "data_volume": 0.0021699517965316772,
-        "study_overview": 5.555577412247658,
-        "sensor3d": 0.00024600327014923096,
-        "events": 0.006831809878349304,
-        "evoked": 4.127621650695801e-06,
-        "decoding": 1.8477439880371094e-06,
-        "drop_grid": 3.1441450119018555e-06,
-        "encoding": 3.427267074584961e-06,
-        "connectivity": 1.2218952178955078e-06,
-        "config": 0.22958819568157196,
-        "runtime": 0.0001650005578994751
+        "verdict": 0.0003250241279602051,
+        "overview": 0.0008743703365325928,
+        "data_volume": 0.0021388977766036987,
+        "study_overview": 0.5415559411048889,
+        "sensor3d": 0.0004229247570037842,
+        "events": 0.013187140226364136,
+        "evoked": 7.852911949157715e-06,
+        "decoding": 3.382563591003418e-06,
+        "drop_grid": 6.064772605895996e-06,
+        "encoding": 5.766749382019043e-06,
+        "connectivity": 4.783272743225098e-06,
+        "config": 0.010425612330436707,
+        "runtime": 0.00023880600929260254
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-11T06:13:57+00:00",
+      "recorded_at": "2026-12-26T13:08:40+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -261,19 +261,19 @@
         "cluster": "auto",
         "analysis": "fc8fb4dca69ab045637754c48f7991ed0c531f1d47f40843681b5c92c72b42e8"
       },
-      "total_s": 10.202216938138008,
-      "accounted_s": 6.45485220849514,
-      "overhead_s": 3.747364729642868,
+      "total_s": 6.692157804965973,
+      "accounted_s": 6.349332556128502,
+      "overhead_s": 0.342825248837471,
       "phases": {
-        "events loading (Study.run)": 0.2700463533401489,
-        "events url map": 0.012637495994567871,
-        "figures build": 0.0019955337047576904,
-        "verdict": 0.00029371678829193115,
-        "report + figures": 6.169879108667374
+        "events loading (Study.run)": 2.5934100300073624,
+        "events url map": 3.105554983019829,
+        "figures build": 0.003740549087524414,
+        "verdict": 0.0008045285940170288,
+        "report + figures": 0.6458224654197693
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261211T061357Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T130840Z_validation.single.html"
   },
   "failures": []
 }
