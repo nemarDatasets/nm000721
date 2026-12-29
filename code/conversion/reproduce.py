@@ -35,7 +35,7 @@ def inventory(root):
             or sum(m[1] == 'Heel Lance' for m in matches) != 11):
         raise ValueError('Unexpected recording inventory. Check the Figshare v3 archive.')
     return {'recordings': [{'format': 'nirs', 'path': archive + '!' + n} for n in names],
-            'exts': {'nirs': len(names), 'xlsx': int(os.path.isfile(os.path.join(root, 'NIRS demographics.xlsx')))}}
+            'exts': {'nirs': len(names)}}
 
 meas = inventory(src)
 C.load_plan = lambda pid: plan

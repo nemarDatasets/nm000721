@@ -170,7 +170,7 @@ sub-293601
 ```
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label"
   }
 }
 
@@ -199,8 +199,8 @@ Brain activity (fNIRS) was recorded following a clinically-required heel lance p
 
 - Recordings converted: 32 of 32 selected (nirs files in the release); subjects: 32; total duration: 12.879 h.
 - fNIRS recording files found by the census, by format: {'nirs': 32}. Only the nirs files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'ds_store': 3, 'xlsx': 1}. They stay available from the source repository.
-- Not converted: the demographics workbook (NIRS demographics.xlsx); Homer aux channels and processed procResult in the .nirs files.
+- Other files in the release were not converted.
+- Not converted: Homer aux channels and processed procResult in the .nirs files.
 - Tasks (BIDS task labels): HandHeelTouch, HeelLance.
 - Wavelengths (census, nm): 780; 850.
 - Signal type (census): Hb concentration (Homer procResult/dc); raw CW intensity (Homer .nirs d).
@@ -209,17 +209,17 @@ Brain activity (fNIRS) was recorded following a clinically-required heel lance p
 ## Participants
 
 - participants.tsv lists the 32 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- Each subject is one infant test occasion (source file code). Per-occasion demographics (gestational and postmenstrual age, postnatal age, sex, birth weight, head measures, delivery, Apgar, ward, ventilation, stimulation site) are in the source workbook NIRS demographics.xlsx and are not carried into participants.tsv.
+- Each subject is one infant test occasion (source file code).
 - Paper values (Jones et al. 2022, eLife): thirty-two infants, 35-42 gestational weeks at birth, 0-7 days of age, 12 female.
 - Census value, population: clinical: neonatal (source: metadata text).
 
 ## Conversion
 
 - Homer .nirs files (MATLAB) were written to SNIRF 1.1: raw intensity `d` -> dataTimeSeries (dataType 1), `t` -> time, SD.MeasList -> measurementList, SD.Lambda -> wavelengths, SD.SrcPos/DetPos -> probe positions when non-zero, `s` onsets -> stim groups (CondNames when present). Durations are not stored in Homer `s`, so events.tsv duration is n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels are the numeric codes of the public release.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 32 of 32 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Original files are not included under sourcedata/ in this copy.
 - Notes from the readers: Homer .nirs MATLAB v5; aux channels in the source (.nirs aux) are not converted; procResult (processed output) in the source is not converted.
 
 ## Optode positions

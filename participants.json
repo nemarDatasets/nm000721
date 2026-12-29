@@ -4,27 +4,27 @@
   },
   "apgar_5min": {
     "Description": "Apgar score at 5 minutes, as given per participant by the source table",
-    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'Apgar 5min'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Apgar 5min'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Apgar 5min') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
+    "Source": "Figshare release (doi:10.6084/m9.figshare.13252388.v3)"
   },
   "birth_weight_g": {
-    "Description": "Birth weight in grams, as given per participant by the source table (column 'Birth weight'); the associated paper (doi:10.7554/elife.71655), page 8, Table 1 gives 'Birth weight (g)'",
+    "Description": "Birth weight in grams, as given per participant by the source table; the associated paper (doi:10.7554/elife.71655), page 8, Table 1 gives 'Birth weight (g)'",
     "Units": "g",
-    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'Birth weight'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Birth weight'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Birth weight') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
+    "Source": "Figshare release (doi:10.6084/m9.figshare.13252388.v3)"
   },
   "gestational_age_weeks": {
-    "Description": "Gestational age at birth in weeks, as given per participant (test occasion) by the source table (column 'Gestational age'); the associated paper (doi:10.7554/elife.71655), page 8, Table 1 legend defines GA as 'weeks from the first day of the mothers last menstrual cycle to birth'",
+    "Description": "Gestational age at birth in weeks, as given per participant (test occasion) by the source table; the associated paper (doi:10.7554/elife.71655), page 8, Table 1 legend defines GA as 'weeks from the first day of the mothers last menstrual cycle to birth'",
     "Units": "week",
-    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'Gestational age'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Gestational age'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Gestational age') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
+    "Source": "Figshare release (doi:10.6084/m9.figshare.13252388.v3)"
   },
   "postmenstrual_age_weeks": {
-    "Description": "Postmenstrual age at the test occasion in weeks, as given per participant by the source table (column 'Postmenstrual age') (unit identified from the values; not stated in the source table, the deposit README or its paper text)",
+    "Description": "Postmenstrual age at the test occasion in weeks, as given per participant by the source table (unit identified from the values; not stated in the source table, the deposit README or its paper text)",
     "Units": "week",
-    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'Postmenstrual age'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Postmenstrual age'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Postmenstrual age') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
+    "Source": "Figshare release (doi:10.6084/m9.figshare.13252388.v3)"
   },
   "postnatal_age_days": {
-    "Description": "Postnatal age at the test occasion in days, as given per participant by the source table (column 'PNA'); the associated paper (doi:10.7554/elife.71655), page 8, Table 1 legend defines PNA as 'postnatal age (days since birth)'",
+    "Description": "Postnatal age at the test occasion in days, as given per participant by the source table; the associated paper (doi:10.7554/elife.71655), page 8, Table 1 legend defines PNA as 'postnatal age (days since birth)'",
     "Units": "day",
-    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'PNA'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'PNA'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'PNA') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
+    "Source": "Figshare release (doi:10.6084/m9.figshare.13252388.v3)"
   },
   "sex": {
     "Description": "Sex of the participant, as given per participant by the source table",
@@ -32,6 +32,6 @@
       "M": "male",
       "F": "female"
     },
-    "Source": "Per-participant values from the source table NIRS demographics.xlsx (sheet 1 'Lance', column 'Sex'); NIRS demographics.xlsx (sheet 2 'Foot tap', column 'Sex'); NIRS demographics.xlsx (sheet 3 'Hand tap', column 'Sex') of the Figshare release (doi:10.6084/m9.figshare.13252388.v3; the table is not included in this copy)."
+    "Source": "Figshare release (doi:10.6084/m9.figshare.13252388.v3)"
   }
 }

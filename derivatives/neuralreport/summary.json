@@ -23,7 +23,7 @@
       42
     ]
   },
-  "bad_channel_fraction": 0.0,
+  "bad_channel_fraction": 0.008929,
   "corrupt_recordings": 0,
   "all_nan_recordings": 0,
   "all_flatline_recordings": 0,

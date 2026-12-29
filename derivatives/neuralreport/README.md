@@ -11,4 +11,4 @@ Automated signal quality and feasibility summary for `Widespread nociceptive map
 - **Total Recording Duration**: 12.8790 hours
 - **Sampling Frequencies (Hz)**: 10.0
 - **Channel Counts**: {'min': 42, 'max': 42, 'median': 42.0, 'unique': [42]}
-- **Bad Channel Fraction**: 0.0000
+- **Bad Channel Fraction**: 0.0089

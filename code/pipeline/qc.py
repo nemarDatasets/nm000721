@@ -1,4 +1,4 @@
-"""Unit and channel-distribution QC of a BIDS-NIRS tree (enrichment pipeline, Bruno 5 Nov 2026 10:52 UTC).
+"""Unit and channel-distribution QC of a BIDS-NIRS tree (enrichment pipeline, 5 Nov 2026).
 
 Read-only on the tree. For every *_nirs.snirf recording it reads the SNIRF file (h5py), its channels.tsv, nirs.json and
 events.tsv and checks:
