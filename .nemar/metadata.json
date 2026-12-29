@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA",
-  "description": "Raw continuous-wave fNIRS recordings from 32 newborn infants, converted to BIDS-NIRS from a public figshare release. Recordings were acquired at 10 Hz with 42 intensity channels (780 and 850 nm) during hand/foot touch and heel lance tasks, to map nociceptive responses in the neonatal somatosensory cortex. The dataset includes event markers, channel quality annotations, and a quality report.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 10 Hz with a Gowerlabs NTS system and a custom EasyCap textile cap, using eight sources and eight detectors forming 21 source-detector pairs at 780 and 850 nm. Infants underwent touch (hand/foot tap, foot brush) or heel lance procedures. Original Homer files were converted to SNIRF 1.1 without filtering or resampling, and channels with very low light and no detectable heartbeat were marked bad.",
+  "description": "Raw continuous-wave fNIRS recordings from 32 newborn infants, converted to BIDS-NIRS (SNIRF) from a public figshare release. Infants underwent tactile stimulation (hand and heel touch, brush) or a clinically required heel lance, enabling study of nociceptive and touch-evoked haemodynamic responses in the neonatal somatosensory cortex. Recordings total 12.879 hours at 10 Hz with 42 channels at 780 and 850 nm.",
+  "methods_description": "Recordings were acquired at 10 Hz with a Gowerlabs NTS system and a custom EasyCap textile cap with eight sources and eight detectors, forming 21 source-detector pairs at 780 and 850 nm. Two tasks were recorded: hand/heel touch (21 recordings) and heel lance (11 recordings). Homer files were converted to SNIRF 1.1 without filtering or resampling, and channels with very low light and no detectable heartbeat were marked bad.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,29 +35,18 @@
       "term": "nociception"
     },
     {
-      "term": "Somatosensory Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013003"
+      "term": "somatosensory cortex"
     },
     {
-      "term": "Pain",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
-    },
-    {
-      "term": "heel lance"
-    },
-    {
-      "term": "SNIRF"
+      "term": "pain"
     },
     {
       "term": "infant"
     },
     {
-      "term": "newborn"
-    },
-    {
-      "term": "touch"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -120,5 +109,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8318557cab35e4c94b85357c37c0c3e2bc2665f4550118566be5e4255fd0a3f4"
+  "source_hash": "727316383d235b891eed5997e3beae47f909bf02ce78e7e81cffddeab9b6916f"
 }
