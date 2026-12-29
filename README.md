@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000721-blue)](https://doi.org/10.82901/nemar.nm000721)
+
 # Widespread nociceptive maps in the human neonatal somatosensory cortex - RAW DATA
 
 This BIDS-NIRS conversion contains raw continuous-wave fNIRS intensity recordings from 32 newborn infants. Each infant has one SNIRF recording. The 32 recordings cover two tasks and have no separate session directories.
